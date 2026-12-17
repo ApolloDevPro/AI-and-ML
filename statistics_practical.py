@@ -18,3 +18,22 @@ print("\nStudent marks:", marks)
 print("Average:", np.mean(marks))
 print("Highest:", np.max(marks))
 print("Lowest:", np.min(marks))
+
+# loads marks from a CSV FILE
+
+data = np.genfromtxt(
+    "student_marks.csv",
+    delimiter=",",
+    skip_header=1,
+    usecols=1
+)
+
+print("Student marks:", data)
+
+print("Average:", np.mean(data))
+print("Median:", np.median(data))
+print("Highest:", np.max(data))
+print("Lowest:", np.min(data))
+print("Total:", np.sum(data))
+print("Standard deviation:", np.std(data))
+print("Variance:", np.var(data))
