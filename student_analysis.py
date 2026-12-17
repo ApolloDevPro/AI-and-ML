@@ -34,3 +34,11 @@ semester_marks =np.array([
 ])
 
 print(semester_marks)
+print("Dimesions:", semester_marks.ndim)
+print("Shape:", semester_marks.shape)
+print("Size:", semester_marks.size)
+print("Data type:", semester_marks.dtype)
+print("Item size:", semester_marks.itemsize)
+print("Total bytes:", semester_marks.nbytes)
+print("Number of elements in each dimension:", semester_marks.shape)
+print("Total number of elements in the array:", semester_marks.size)
