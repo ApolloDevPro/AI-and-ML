@@ -1,0 +1,501 @@
+Student_ID,Name,Age,Gender,City,Course,Year_of_Study,Math_Marks,Science_Marks,English_Marks,Average_Marks,Grade,Attendance_Percent,Weekly_Study_Hours,Extracurricular_Activity,Scholarship,Residence_Type,Email,Enrollment_Date,Phone
+S0001,Brian Nalubega,21,Male,Kampala,Medicine,2,72.0,73.0,74.0,73.0,B,85.6,16.1,Music,Yes,Day,brian.nalubega@student.edu,2023-01-23,0700602278
+S0002,Faith Wasswa,21,Female,Kampala,Law,2,93.0,74.0,79.0,82.0,A,78.5,8.8,Chess,No,Day,faith.wasswa@student.edu,2023-02-13,0751904226
+S0003,Prossy Ssemakula,23,Female,Kampala,Education,3,72.0,71.0,69.0,70.7,B,90.0,6.7,Football,Yes,Boarding,prossy.ssemakula@student.edu,2024-01-20,0700746944
+S0004,Juliet Wasswa,22,Female,Masaka,Medicine,3,62.0,84.0,85.0,77.0,B,71.0,21.1,Debate Club,No,Boarding,juliet.wasswa@student.edu,2023-12-16,0772181235
+S0005,Gloria Ssekandi,25,Female,Mbarara,Law,3,67.0,62.0,70.0,66.3,C,93.4,5.3,Music,No,Boarding,gloria.ssekandi@student.edu,2024-03-02,0701254586
+S0006,Mary Tumusiime,19,Female,Lira,Business Administration,3,54.0,62.0,58.0,58.0,D,81.8,7.7,No Activity,Yes,Day,mary.tumusiime@student.edu,2023-02-28,0751366275
+S0007,Fred Mutesi,18,Male,Entebbe,Education,4,75.0,76.0,60.0,70.3,B,81.4,10.2,Chess,Yes,Boarding,fred.mutesi@student.edu,2024-04-07,
+S0008,Joan Wasswa,17,Female,Mbale,Engineering,2,49.0,54.0,59.0,54.0,D,76.3,13.9,No Activity,No,Boarding,joan.wasswa@student.edu,2023-07-15,0701239923
+S0009,Moses Akello,21,Male,Masaka,Engineering,1,99.0,100.0,73.0,90.7,A,82.9,21.8,Debate Club,No,Day,moses.akello@student.edu,2023-02-02,0700605854
+S0010,Natasha Nakamya,23,Female,Mbarara,Medicine,2,54.0,67.0,55.0,58.7,D,79.2,8.1,Football,No,Day,natasha.nakamya@student.edu,2023-09-03,0700609396
+S0011,Simon Byaruhanga,17,Male,Unknown,Engineering,1,88.0,91.0,100.0,93.0,A,85.4,14.05,Athletics,Yes,Boarding,simon.byaruhanga@student.edu,2024-01-18,0751804644
+S0012,Agnes Ssemakula,18,Female,Fort Portal,Law,3,59.0,75.0,71.0,68.3,C,70.1,17.1,Football,Yes,Day,agnes.ssemakula@student.edu,2024-03-07,0700825808
+S0013,Martin Wasswa,19,Male,Kampala,Computer Science,2,80.0,71.0,77.0,76.0,B,80.4,18.5,Football,Yes,Day,martin.wasswa@student.edu,2023-07-12,0772808530
+S0014,Irene Nansubuga,21,Female,Masaka,Economics,1,70.0,60.0,52.0,60.7,C,82.4,14.3,Debate Club,Yes,Boarding,irene.nansubuga@student.edu,2023-08-02,0782404985
+S0015,David Musoke,25,Male,Entebbe,Engineering,3,63.0,74.0,80.0,72.3,B,96.9,16.8,Football,Yes,Day,david.musoke@student.edu,2024-02-06,0701399414
+S0016,Esther Musoke,20,Female,Mbarara,Education,1,52.0,58.0,67.0,59.0,D,68.1,17.9,Volunteering,Yes,Boarding,esther.musoke@student.edu,2024-07-31,0782588529
+S0017,Patience Mwesigwa,21,Female,Mbale,Business Administration,4,77.0,66.0,71.0,71.3,B,70.8,8.7,Music,No,Boarding,patience.mwesigwa@student.edu,2023-01-15,0782904435
+S0018,Denis Kabugo,25,Male,Entebbe,Engineering,1,64.0,70.0,61.0,65.0,C,81.4,7.4,Drama,No,Day,denis.kabugo@student.edu,2022-10-08,0700675748
+S0019,Agnes Auma,21,Female,Jinja,Education,3,80.0,75.0,76.0,77.0,B,100.0,7.5,Debate Club,No,Boarding,agnes.auma@student.edu,2023-10-07,0772426814
+S0020,Moses Mugisha,19,Male,Kampala,Law,3,78.0,85.0,65.0,76.0,B,76.1,12.3,Music,Yes,Day,moses.mugisha@student.edu,2025-01-12,0700595918
+S0021,Christine Kyomuhendo,23,Female,Mbale,Agriculture,2,53.0,81.0,70.0,68.0,C,100.0,2.0,Music,No,Day,christine.kyomuhendo@student.edu,2023-08-27,0700403655
+S0022,Patrick Nakamya,17,Male,Mbarara,Agriculture,2,93.0,84.0,76.0,84.3,A,90.4,26.8,Chess,No,Day,patrick.nakamya@student.edu,2023-12-26,0782180178
+S0023,Brenda Lubega,25,Female,Entebbe,Agriculture,3,72.0,83.0,75.0,76.7,B,87.5,12.9,Chess,No,Boarding,brenda.lubega@student.edu,2022-10-15,0701571283
+S0024,Patrick Musoke,20,Male,Mbarara,Law,1,76.0,78.0,67.0,73.7,B,81.8,13.7,Volunteering,Yes,Boarding,patrick.musoke@student.edu,2024-11-01,0751505639
+S0025,Stella Nakamya,18,Female,Unknown,Engineering,3,52.0,66.0,73.0,63.7,C,76.7,9.4,Drama,No,Day,stella.nakamya@student.edu,2023-04-08,0772320944
+S0026,Racheal Atim,23,Female,Entebbe,Education,4,56.0,70.0,54.0,60.0,C,65.2,17.2,Chess,Yes,Day,racheal.atim@student.edu,2022-08-07,0700709717
+S0027,Faith Tendo,20,Female,Arua,Medicine,1,63.0,56.0,76.0,65.0,C,100.0,18.9,Volunteering,No,Boarding,faith.tendo@student.edu,2024-09-26,0700248625
+S0028,Isaac Lubega,17,Male,Entebbe,Economics,4,72.0,66.0,76.0,71.3,B,86.2,24.6,Debate Club,No,Boarding,isaac.lubega@student.edu,2023-10-19,0701374526
+S0029,Diana Kabugo,25,Female,Masaka,Economics,4,63.0,63.0,74.0,66.7,C,97.8,8.0,Music,No,Boarding,diana.kabugo@student.edu,2022-09-14,0751239046
+S0030,Edward Nabirye,20,Male,Entebbe,Agriculture,3,87.0,78.0,70.0,78.3,B,75.7,20.8,Volunteering,No,Boarding,edward.nabirye@student.edu,2024-07-04,0701960059
+S0031,Sarah Atim,23,Female,Fort Portal,Medicine,1,65.0,57.0,75.0,65.7,C,94.7,6.0,Athletics,Yes,Boarding,sarah.atim@student.edu,2023-06-22,0701393148
+S0032,Irene Okello,23,Female,Arua,Computer Science,4,66.0,60.0,73.0,66.3,C,78.3,2.7,Football,No,Day,irene.okello@student.edu,2024-11-02,
+S0033,Joan Nakato,21,Female,Gulu,Business Administration,3,71.0,79.0,64.0,71.3,B,84.5,19.2,Athletics,Yes,Boarding,joan.nakato@student.edu,2022-12-31,0751342623
+S0034,Faith Lubega,18,Unknown,Arua,Medicine,1,77.0,85.0,85.0,82.3,A,89.6,12.8,Athletics,No,Boarding,faith.lubega@student.edu,2023-01-31,0782609755
+S0035,Timothy Babirye,18,Male,Mbarara,Business Administration,3,80.0,77.0,67.0,74.7,B,84.1,14.9,Music,Yes,Boarding,timothy.babirye@student.edu,2022-11-21,0782126040
+S0036,Simon Tendo,17,Male,Fort Portal,Law,4,67.0,60.0,73.0,66.7,C,79.6,12.1,Athletics,Yes,Boarding,simon.tendo@student.edu,2024-09-02,0772103764
+S0037,Collins Ochieng,21,Male,Lira,Medicine,4,86.0,72.0,67.0,75.0,B,64.1,17.8,Athletics,No,Day,collins.ochieng@student.edu,2023-02-06,0782814696
+S0038,Ivan Nakamya,22,Male,Kampala,Medicine,4,91.0,75.0,71.0,79.0,B,87.1,24.4,Football,Yes,Boarding,ivan.nakamya@student.edu,2023-05-18,0782525112
+S0039,Prossy Mwesigwa,20,Female,Mbale,Economics,4,77.0,70.0,81.0,76.0,B,79.9,14.4,Chess,No,Boarding,prossy.mwesigwa@student.edu,2023-06-09,
+S0040,Mercy Wasswa,21,Female,Mbarara,Medicine,3,91.0,90.0,75.0,85.3,A,84.3,23.5,Athletics,No,Boarding,mercy.wasswa@student.edu,2023-02-18,0772536397
+S0041,Daniel Nabirye,20,Male,Jinja,Economics,2,84.0,89.0,85.0,86.0,A,75.9,22.9,Football,Yes,Boarding,daniel.nabirye@student.edu,2023-11-06,0751494375
+S0042,Irene Wasswa,22,Female,Kampala,Engineering,1,90.0,78.0,89.0,85.7,A,81.6,25.9,Debate Club,No,Day,irene.wasswa@student.edu,2024-02-02,0751226782
+S0043,Moses Kyomuhendo,23,Male,Arua,Business Administration,4,68.0,83.0,97.0,82.7,A,69.6,16.0,Music,Yes,Boarding,moses.kyomuhendo@student.edu,2024-09-11,0751101825
+S0044,Samuel Byaruhanga,19,Male,Lira,Business Administration,2,66.0,71.0,82.0,73.0,B,95.1,14.1,Music,No,Day,samuel.byaruhanga@student.edu,2023-12-08,0751887201
+S0045,Esther Kyomuhendo,20,Female,Gulu,Economics,3,79.0,71.0,63.0,71.0,B,84.1,12.0,Football,No,Boarding,esther.kyomuhendo@student.edu,2022-12-16,0751979871
+S0046,Juliet Ochieng,25,Female,Arua,Computer Science,4,70.0,67.0,71.0,69.3,C,85.0,14.8,Drama,Yes,Day,juliet.ochieng@student.edu,2024-12-03,0782225872
+S0047,Natasha Lubega,24,Female,Mbale,Business Administration,2,72.0,75.0,85.0,77.3,B,94.8,13.9,Debate Club,No,Boarding,natasha.lubega@student.edu,2023-11-27,0772847659
+S0048,Racheal Auma,23,Female,Kampala,Economics,4,96.0,71.0,76.0,81.0,A,89.8,16.4,Volunteering,Yes,Day,racheal.auma@student.edu,2023-02-12,0700875849
+S0049,Diana Mwesigwa,24,Female,Arua,Medicine,1,72.0,71.0,86.0,76.3,B,86.4,21.3,Debate Club,No,Day,diana.mwesigwa@student.edu,2022-10-12,0751365512
+S0050,Ruth Byaruhanga,18,Female,Lira,Economics,1,71.0,71.0,65.0,69.0,C,77.8,11.2,Music,No,Day,ruth.byaruhanga@student.edu,2024-11-29,0751168133
+S0051,Agnes Babirye,25,Female,Unknown,Education,1,77.0,53.0,67.0,65.7,C,78.5,14.05,Athletics,Yes,Boarding,agnes.babirye@student.edu,2023-04-15,0782509113
+S0052,Brenda Opio,25,Female,Unknown,Computer Science,4,75.0,64.0,87.0,75.3,B,100.0,9.0,Chess,No,Boarding,brenda.opio@student.edu,2024-07-05,0701180111
+S0053,Stella Tendo,19,Female,Lira,Computer Science,1,91.0,90.0,85.0,88.7,A,100.0,25.1,Debate Club,No,Day,stella.tendo@student.edu,2023-09-05,0751548845
+S0054,Ivan Tendo,21,Male,Lira,Computer Science,4,54.0,61.0,71.0,62.0,C,68.2,4.5,Football,Yes,Boarding,ivan.tendo@student.edu,2023-08-10,0751995751
+S0055,Collins Mugisha,21,Unknown,Mbale,Agriculture,1,72.0,75.0,67.0,71.3,B,81.4,17.2,Debate Club,Yes,Boarding,collins.mugisha@student.edu,2023-07-16,0700394269
+S0056,Samuel Kato,18,Male,Lira,Education,2,81.0,58.0,72.0,70.3,B,81.4,14.1,Debate Club,Yes,Boarding,samuel.kato@student.edu,2024-03-27,
+S0057,Hellen Nabirye,23,Female,Arua,Education,4,68.0,63.0,72.0,67.7,C,86.5,10.7,Drama,Yes,Boarding,hellen.nabirye@student.edu,2024-09-03,0751765807
+S0058,Grace Musoke,21,Female,Jinja,Business Administration,3,63.0,71.0,74.0,69.3,C,83.4,9.7,No Activity,No,Boarding,grace.musoke@student.edu,2024-03-06,0772361435
+S0059,Simon Akello,19,Male,Masaka,Education,3,95.0,87.0,76.0,86.0,A,76.2,14.05,Debate Club,No,Boarding,simon.akello@student.edu,2023-05-07,0751557431
+S0060,Linda Nakamya,22,Female,Masaka,Law,4,85.0,84.0,66.0,78.3,B,88.4,13.2,Football,No,Day,linda.nakamya@student.edu,2024-01-05,0701430932
+S0061,Susan Akello,21,Female,Mbarara,Business Administration,3,96.0,77.0,87.0,86.7,A,88.8,16.8,Athletics,No,Boarding,susan.akello@student.edu,2024-08-15,0772910741
+S0062,Isaac Nakato,17,Male,Masaka,Agriculture,4,67.0,56.0,83.0,68.7,C,88.5,16.9,Debate Club,No,Day,isaac.nakato@student.edu,2024-10-12,0751923281
+S0063,Diana Mutesi,21,Female,Mbale,Computer Science,3,88.0,88.0,80.0,85.3,A,84.7,20.4,Volunteering,No,Day,diana.mutesi@student.edu,2023-10-23,0782130420
+S0064,Denis Mugisha,20,Male,Mbarara,Medicine,1,82.0,87.0,80.0,83.0,A,84.1,14.05,Music,No,Day,denis.mugisha@student.edu,2023-06-14,0782681071
+S0065,Emmanuel Nakamya,19,Male,Arua,Law,3,69.0,63.0,72.0,68.0,C,83.7,11.2,No Activity,Yes,Boarding,emmanuel.nakamya@student.edu,2023-08-27,0701313317
+S0066,Isaac Nalubega,23,Male,Kampala,Education,1,64.0,45.0,64.0,57.7,D,61.4,15.5,Athletics,Yes,Day,isaac.nalubega@student.edu,2022-12-30,0700151879
+S0067,Winnie Mutesi,18,Female,Masaka,Law,4,70.0,70.0,83.0,74.3,B,86.4,15.1,Volunteering,No,Boarding,winnie.mutesi@student.edu,2022-11-01,
+S0068,Esther Tendo,18,Female,Unknown,Law,4,74.0,64.0,68.0,68.7,C,73.8,15.3,Drama,No,Day,esther.tendo@student.edu,2024-08-29,0701889229
+S0069,Ruth Mugisha,21,Female,Mbale,Business Administration,4,77.0,78.0,81.0,78.7,B,98.2,19.6,Volunteering,No,Boarding,ruth.mugisha@student.edu,2023-03-13,0772775797
+S0070,Ronald Babirye,21,Male,Mbale,Business Administration,1,60.0,76.0,74.0,70.0,B,74.7,12.0,Drama,Yes,Boarding,ronald.babirye@student.edu,2024-05-23,0751609162
+S0071,Timothy Auma,21,Male,Fort Portal,Business Administration,2,86.0,92.0,94.0,90.7,A,79.0,24.1,Debate Club,Yes,Day,timothy.auma@student.edu,2023-07-23,0700676830
+S0072,Patrick Mutesi,24,Male,Jinja,Computer Science,2,68.0,81.0,80.0,76.3,B,68.9,21.0,Football,No,Boarding,patrick.mutesi@student.edu,2023-11-25,0772279057
+S0073,Irene Babirye,21,Female,Masaka,Education,3,82.0,74.0,69.0,75.0,B,85.1,21.0,No Activity,Yes,Boarding,irene.babirye@student.edu,2024-03-02,0782535019
+S0074,Brian Atim,21,Male,Masaka,Medicine,2,79.0,69.0,75.0,74.3,B,82.9,9.1,Chess,Yes,Boarding,brian.atim@student.edu,2025-01-08,
+S0075,Henry Okello,21,Male,Mbale,Engineering,3,54.0,63.0,63.0,60.0,C,68.1,10.4,Athletics,No,Day,henry.okello@student.edu,2023-03-08,0751368165
+S0076,Esther Byaruhanga,23,Female,Entebbe,Medicine,1,76.0,74.0,78.0,76.0,B,81.4,17.1,Chess,No,Day,esther.byaruhanga@student.edu,2023-11-25,0751525941
+S0077,Moses Namukasa,21,Male,Arua,Economics,2,53.0,59.0,48.0,53.3,D,65.8,7.9,Chess,No,Day,moses.namukasa@student.edu,2022-08-20,0700123456
+S0078,Ruth Nansubuga,24,Female,Gulu,Business Administration,3,78.0,81.0,76.0,78.3,B,81.4,11.0,Football,No,Boarding,ruth.nansubuga@student.edu,2023-12-30,0782684394
+S0079,Denis Tendo,20,Male,Entebbe,Engineering,4,55.0,62.0,31.0,49.3,F,51.8,13.9,No Activity,Yes,Boarding,denis.tendo@student.edu,2024-09-26,0782225559
+S0080,Natasha Ochieng,19,Female,Mbale,Business Administration,3,61.0,83.0,76.0,73.3,B,92.3,11.1,Chess,Yes,Boarding,natasha.ochieng@student.edu,2022-09-03,0772774449
+S0081,Juliet Nalubega,19,Female,Arua,Business Administration,1,73.0,54.0,49.0,58.7,D,76.2,14.05,Drama,No,Boarding,juliet.nalubega@student.edu,2022-12-02,0772178822
+S0082,Fred Ssekandi,25,Male,Mbarara,Medicine,4,82.0,57.0,75.0,71.3,B,79.7,13.9,Debate Club,Yes,Day,fred.ssekandi@student.edu,2023-05-14,0772624922
+S0083,Esther Ochieng,21,Female,Arua,Engineering,3,61.0,69.0,75.0,68.3,C,93.9,8.2,Athletics,Yes,Boarding,esther.ochieng@student.edu,2024-06-28,0782677122
+S0084,Stella Nalubega,20,Female,Mbarara,Law,3,66.0,74.0,57.0,65.7,C,82.3,3.5,Athletics,No,Boarding,stella.nalubega@student.edu,2024-08-11,0772574990
+S0085,Doreen Kato,20,Female,Entebbe,Education,3,78.0,62.0,55.0,65.0,C,95.0,16.2,Football,Yes,Day,doreen.kato@student.edu,2024-11-19,
+S0086,Natasha Namukasa,23,Female,Fort Portal,Business Administration,2,65.0,62.0,73.0,66.7,C,92.1,2.6,Chess,Yes,Day,natasha.namukasa@student.edu,2025-01-12,0782548185
+S0087,Esther Kabugo,22,Female,Arua,Computer Science,2,68.0,66.0,56.0,63.3,C,100.0,17.2,Football,Yes,Boarding,esther.kabugo@student.edu,2023-09-20,0772674394
+S0088,Isaac Kyomuhendo,21,Male,Entebbe,Business Administration,1,72.0,71.0,63.0,68.7,C,83.4,9.6,Athletics,Yes,Day,isaac.kyomuhendo@student.edu,2022-12-09,0772355942
+S0089,Ronald Mutesi,17,Male,Masaka,Computer Science,2,55.0,51.0,78.0,61.3,C,75.0,12.3,Volunteering,No,Day,ronald.mutesi@student.edu,2022-10-23,0700283181
+S0090,Brenda Tumusiime,17,Female,Kampala,Law,1,59.0,69.0,62.0,63.3,C,71.1,22.1,Chess,Yes,Boarding,brenda.tumusiime@student.edu,2023-09-07,0751682876
+S0091,Gloria Kato,19,Female,Fort Portal,Economics,4,63.0,76.0,85.0,74.7,B,89.8,14.9,Drama,Yes,Day,gloria.kato@student.edu,2022-08-22,0700434797
+S0092,Brenda Nakamya,17,Female,Jinja,Economics,3,80.0,95.0,84.0,86.3,A,90.2,18.1,Athletics,No,Boarding,brenda.nakamya@student.edu,2024-04-23,0772486196
+S0093,Collins Mutesi,18,Male,Fort Portal,Engineering,2,83.0,74.0,88.0,81.7,A,71.9,14.05,Athletics,No,Boarding,collins.mutesi@student.edu,2024-03-02,0751948673
+S0094,Collins Nakamya,22,Male,Jinja,Computer Science,3,74.0,62.0,75.0,70.3,B,68.4,5.8,Debate Club,No,Day,collins.nakamya@student.edu,2023-02-20,0701311961
+S0095,Joseph Byaruhanga,22,Male,Entebbe,Engineering,4,72.0,71.0,83.0,75.3,B,84.9,13.5,Chess,No,Boarding,joseph.byaruhanga@student.edu,2022-09-17,
+S0096,Faith Ssemakula,17,Female,Arua,Education,4,83.0,72.0,68.0,74.3,B,55.6,12.5,Athletics,Unknown,Day,faith.ssemakula@student.edu,2024-09-23,0782501434
+S0097,Joseph Wasswa,19,Male,Gulu,Education,1,72.0,70.0,62.0,68.0,C,93.7,2.0,Debate Club,Yes,Boarding,joseph.wasswa@student.edu,2024-01-07,0782882070
+S0098,Moses Atim,19,Male,Entebbe,Business Administration,4,78.0,57.0,64.0,66.3,C,97.0,15.3,Drama,No,Boarding,moses.atim@student.edu,2023-07-16,0701320206
+S0099,Christine Mutesi,18,Female,Arua,Engineering,3,54.0,71.0,72.0,65.7,C,73.8,8.9,Debate Club,No,Day,christine.mutesi@student.edu,2022-11-16,0782383367
+S0100,Joel Namukasa,21,Male,Gulu,Medicine,2,85.0,81.0,60.0,75.3,B,73.7,22.5,Drama,Yes,Boarding,joel.namukasa@student.edu,2024-08-15,0751888645
+S0101,Joel Lubega,19,Male,Kampala,Business Administration,2,38.0,34.0,42.0,38.0,F,81.4,6.0,No Activity,No,Day,joel.lubega@student.edu,2023-08-29,0700622343
+S0102,Diana Lubega,17,Female,Kampala,Engineering,3,80.0,59.0,71.0,70.0,B,75.6,10.0,Athletics,No,Boarding,diana.lubega@student.edu,2024-11-22,0751702177
+S0103,Agnes Opio,19,Female,Mbale,Medicine,3,60.0,54.0,69.0,61.0,C,79.6,2.1,Athletics,Yes,Boarding,agnes.opio@student.edu,2024-11-13,0751231988
+S0104,Faith Namukasa,18,Female,Arua,Law,3,72.0,71.0,45.0,62.7,C,100.0,10.0,Music,Yes,Boarding,faith.namukasa@student.edu,2024-04-14,0701654933
+S0105,Irene Nabirye,24,Female,Unknown,Economics,1,77.0,76.0,80.0,77.7,B,95.4,11.6,Drama,Yes,Day,irene.nabirye@student.edu,2024-05-16,0772197096
+S0106,Linda Akello,23,Female,Masaka,Education,1,87.0,71.0,82.0,80.0,A,81.4,14.05,Football,Yes,Day,linda.akello@student.edu,2024-04-28,0751360522
+S0107,Brenda Tendo,22,Female,Lira,Economics,2,79.0,83.0,84.0,82.0,A,86.5,20.8,Debate Club,Yes,Boarding,brenda.tendo@student.edu,2023-05-04,0782519175
+S0108,Joan Kiggundu,21,Female,Arua,Education,4,61.0,58.0,49.0,56.0,D,79.4,9.1,No Activity,No,Boarding,joan.kiggundu@student.edu,2023-06-06,0782552813
+S0109,Collins Nakato,21,Male,Mbale,Agriculture,4,100.0,100.0,100.0,100.0,A,92.9,21.3,Debate Club,No,Day,collins.nakato@student.edu,2024-11-05,
+S0110,Natasha Mwesigwa,24,Female,Lira,Law,2,76.0,62.0,90.0,76.0,B,66.7,13.1,Chess,No,Boarding,natasha.mwesigwa@student.edu,2022-09-05,0700233428
+S0111,Peter Tumusiime,25,Male,Lira,Law,2,58.0,67.0,62.0,62.3,C,100.0,7.9,Drama,No,Day,peter.tumusiime@student.edu,2024-10-25,0700545854
+S0112,Winnie Kabugo,22,Female,Mbarara,Medicine,3,100.0,90.0,86.0,92.0,A,100.0,17.9,Drama,No,Day,winnie.kabugo@student.edu,2023-04-18,0782715699
+S0113,Timothy Nalubega,20,Male,Entebbe,Engineering,1,59.0,50.0,67.0,58.7,D,74.9,7.5,No Activity,Yes,Boarding,timothy.nalubega@student.edu,2024-10-20,
+S0114,Irene Lubega,20,Female,Kampala,Engineering,3,64.0,77.0,88.0,76.3,B,81.4,16.0,Volunteering,Yes,Day,irene.lubega@student.edu,2023-10-31,0700510539
+S0115,Irene Kato,21,Female,Masaka,Economics,1,83.0,75.0,90.0,82.7,A,77.1,21.8,Debate Club,No,Boarding,irene.kato@student.edu,2023-11-18,
+S0116,Moses Opio,19,Male,Arua,Agriculture,3,73.0,65.0,62.0,66.7,C,81.6,13.0,Volunteering,No,Day,moses.opio@student.edu,2024-09-01,0782570758
+S0117,Stella Ssemakula,19,Female,Gulu,Computer Science,4,81.0,76.0,55.0,70.7,B,78.0,18.1,Drama,No,Day,stella.ssemakula@student.edu,2024-02-18,0772921147
+S0118,Fred Ssemakula,24,Male,Gulu,Law,2,76.0,82.0,87.0,81.7,A,70.3,18.0,Music,Unknown,Day,fred.ssemakula@student.edu,2024-02-07,0700334671
+S0119,Mary Wasswa,22,Female,Entebbe,Economics,4,53.0,61.0,72.0,62.0,C,83.0,3.2,Chess,Yes,Day,mary.wasswa@student.edu,2023-03-04,0772259455
+S0120,Martin Ochieng,20,Male,Masaka,Economics,2,85.0,71.0,80.0,78.7,B,75.1,20.4,No Activity,No,Day,martin.ochieng@student.edu,2023-10-09,0701815207
+S0121,Susan Musoke,17,Female,Mbale,Business Administration,3,57.0,67.0,68.0,64.0,C,80.0,8.1,No Activity,Yes,Boarding,susan.musoke@student.edu,2022-09-09,0700965489
+S0122,Samuel Mwesigwa,19,Male,Masaka,Engineering,3,74.0,78.0,85.0,79.0,B,93.8,13.7,Chess,Yes,Day,samuel.mwesigwa@student.edu,2022-12-10,0782189132
+S0123,Linda Byaruhanga,17,Female,Jinja,Education,3,66.0,64.0,72.0,67.3,C,63.4,16.2,Music,Yes,Day,linda.byaruhanga@student.edu,2023-09-18,0701914598
+S0124,Grace Byaruhanga,20,Female,Lira,Medicine,1,43.0,57.0,100.0,66.7,C,71.2,10.4,Music,Yes,Day,grace.byaruhanga@student.edu,2023-11-04,0700101432
+S0125,Faith Kabugo,22,Female,Arua,Engineering,2,67.0,71.0,75.0,71.0,B,79.9,14.05,Volunteering,No,Day,faith.kabugo@student.edu,2024-11-25,0772343874
+S0126,Gloria Auma,23,Female,Jinja,Economics,4,86.0,77.0,83.0,82.0,A,73.5,16.8,No Activity,No,Boarding,gloria.auma@student.edu,2024-10-06,0701139417
+S0127,Patrick Byaruhanga,21,Unknown,Gulu,Agriculture,3,54.0,56.0,52.0,54.0,D,65.6,3.2,No Activity,Yes,Day,patrick.byaruhanga@student.edu,2024-05-10,0751234182
+S0128,Ivan Atim,22,Male,Arua,Medicine,1,63.0,77.0,58.0,66.0,C,83.9,17.8,Volunteering,Yes,Boarding,ivan.atim@student.edu,2024-02-18,0751653913
+S0129,Winnie Wasswa,25,Female,Mbale,Medicine,3,77.0,85.0,75.0,79.0,B,81.0,14.05,Chess,No,Boarding,winnie.wasswa@student.edu,2024-06-09,0741776203
+S0130,Simon Nakamya,20,Male,Fort Portal,Medicine,1,77.0,85.0,87.0,83.0,A,80.1,28.0,Athletics,Unknown,Boarding,simon.nakamya@student.edu,2023-08-09,0700204275
+S0131,Linda Lubega,24,Female,Kampala,Computer Science,2,79.0,78.0,87.0,81.3,A,80.8,8.4,Football,Yes,Day,linda.lubega@student.edu,2024-07-11,0700414939
+S0132,Mary Kabugo,20,Female,Unknown,Economics,2,76.0,63.0,72.0,70.3,B,96.2,14.4,No Activity,Yes,Boarding,mary.kabugo@student.edu,2024-05-23,0701711205
+S0133,Brian Ochieng,21,Male,Masaka,Engineering,1,58.0,58.0,66.0,60.7,C,63.4,13.9,Music,Yes,Boarding,brian.ochieng@student.edu,2022-09-14,0772506933
+S0134,Juliet Tendo,23,Female,Unknown,Computer Science,3,86.0,69.0,88.0,81.0,A,94.9,14.05,Football,No,Boarding,juliet.tendo@student.edu,2024-05-09,0751334443
+S0135,Prossy Nansubuga,17,Female,Masaka,Computer Science,2,73.0,71.0,76.0,73.3,B,100.0,19.8,Music,Yes,Boarding,prossy.nansubuga@student.edu,2024-07-22,0701101207
+S0136,Sarah Mugisha,21,Female,Fort Portal,Business Administration,2,79.0,82.0,69.0,76.7,B,91.4,11.7,Drama,Yes,Day,sarah.mugisha@student.edu,2023-12-09,
+S0137,Stella Kyomuhendo,22,Female,Mbarara,Business Administration,2,80.0,72.0,72.0,74.7,B,86.6,5.1,Chess,Unknown,Boarding,stella.kyomuhendo@student.edu,2023-02-14,0751583069
+S0138,Andrew Tumusiime,24,Male,Arua,Education,2,75.0,68.0,67.0,70.0,B,64.4,25.2,Music,Yes,Day,andrew.tumusiime@student.edu,2022-11-09,0700123456
+S0139,Mary Kiggundu,19,Female,Entebbe,Engineering,3,78.0,82.0,78.0,79.3,B,78.6,16.0,Volunteering,No,Boarding,mary.kiggundu@student.edu,2023-01-28,0772598392
+S0140,Brian Mugisha,22,Male,Mbarara,Engineering,3,67.0,58.0,49.0,58.0,D,83.2,13.3,Volunteering,Yes,Day,brian.mugisha@student.edu,2023-01-17,0701346172
+S0141,Racheal Tumusiime,24,Female,Lira,Medicine,1,87.0,61.0,88.0,78.7,B,81.4,18.2,Athletics,Yes,Day,racheal.tumusiime@student.edu,2022-08-30,0701359059
+S0142,Grace Kiggundu,22,Female,Arua,Medicine,3,66.0,71.0,73.0,70.0,B,70.2,16.3,Athletics,No,Day,grace.kiggundu@student.edu,2023-05-10,0700531814
+S0143,Patience Nabirye,24,Female,Masaka,Engineering,3,77.0,64.0,70.0,70.3,B,66.3,21.8,No Activity,No,Day,patience.nabirye@student.edu,2024-11-10,0751157995
+S0144,Racheal Kabugo,18,Female,Lira,Economics,4,83.0,71.0,82.0,78.7,B,81.4,17.9,Volunteering,No,Day,racheal.kabugo@student.edu,2024-09-03,0700303544
+S0145,Mercy Tendo,25,Female,Unknown,Law,1,64.0,77.0,61.0,67.3,C,84.1,5.3,Volunteering,Yes,Day,mercy.tendo@student.edu,2023-02-07,0782807225
+S0146,Emmanuel Byaruhanga,25,Male,Lira,Business Administration,4,59.0,86.0,93.0,79.3,B,72.6,18.8,Drama,No,Boarding,emmanuel.byaruhanga@student.edu,2024-07-27,0782185031
+S0147,Collins Namukasa,22,Male,Mbale,Business Administration,3,63.0,51.0,67.0,60.3,C,74.1,15.1,Drama,Yes,Day,collins.namukasa@student.edu,2024-08-08,0751338908
+S0148,Kevin Lubega,18,Male,Jinja,Engineering,2,72.0,49.0,66.0,62.3,C,66.9,13.2,Volunteering,No,Day,kevin.lubega@student.edu,2022-08-13,0782488201
+S0149,Denis Musoke,23,Male,Masaka,Engineering,1,52.0,70.0,68.0,63.3,C,79.7,10.1,Chess,No,Day,denis.musoke@student.edu,2024-05-08,
+S0150,Esther Tumusiime,24,Female,Gulu,Business Administration,4,66.0,43.0,44.0,51.0,D,69.8,8.9,Debate Club,No,Day,esther.tumusiime@student.edu,2023-12-02,0700829623
+S0151,Ronald Ssemakula,19,Male,Unknown,Engineering,2,79.0,78.0,84.0,80.3,A,69.5,13.6,Athletics,No,Day,ronald.ssemakula@student.edu,2023-10-18,0751853225
+S0152,Kevin Kabugo,24,Male,Fort Portal,Economics,3,83.0,64.0,71.0,72.7,B,81.4,11.9,Volunteering,No,Boarding,kevin.kabugo@student.edu,2022-11-15,0782479919
+S0153,Joseph Musoke,17,Male,Lira,Business Administration,3,85.0,59.0,66.0,70.0,B,81.4,14.9,Football,No,Boarding,joseph.musoke@student.edu,2024-04-14,0782307701
+S0154,Derrick Nalubega,21,Male,Mbale,Business Administration,4,78.0,93.0,84.0,85.0,A,100.0,20.8,Athletics,Yes,Day,derrick.nalubega@student.edu,2025-01-01,0700935782
+S0155,Collins Musoke,22,Male,Arua,Engineering,2,52.0,56.0,72.0,60.0,C,81.4,7.0,Chess,No,Boarding,collins.musoke@student.edu,2023-12-11,0751875033
+S0156,Natasha Auma,18,Female,Mbale,Medicine,4,65.0,71.0,64.0,66.7,C,100.0,4.8,Volunteering,No,Day,natasha.auma@student.edu,2023-07-16,
+S0157,Gloria Mutesi,23,Female,Mbale,Economics,1,70.0,61.0,83.0,71.3,B,65.5,4.8,Athletics,No,Day,gloria.mutesi@student.edu,2023-11-30,0772619774
+S0158,Collins Wasswa,21,Male,Arua,Engineering,4,88.0,85.0,75.0,82.7,A,84.6,20.2,Athletics,No,Day,collins.wasswa@student.edu,2023-03-23,0772426857
+S0159,Moses Lubega,24,Male,Jinja,Education,1,54.0,24.0,59.0,45.7,F,88.4,12.5,Debate Club,No,Day,moses.lubega@student.edu,2024-01-12,0772342020
+S0160,Juliet Mugisha,22,Female,Kampala,Medicine,1,66.0,65.0,61.0,64.0,C,73.9,17.1,Athletics,Yes,Day,juliet.mugisha@student.edu,2022-08-06,0782332199
+S0161,Joel Auma,24,Male,Fort Portal,Business Administration,1,65.0,68.0,68.0,67.0,C,74.6,14.05,Football,Yes,Boarding,joel.auma@student.edu,2024-11-25,0751897411
+S0162,Racheal Namukasa,23,Female,Jinja,Agriculture,2,72.0,72.0,80.0,74.7,B,96.0,17.2,Athletics,Yes,Day,racheal.namukasa@student.edu,2022-09-19,0751214303
+S0163,Isaac Mwesigwa,18,Male,Arua,Education,3,82.0,86.0,82.0,83.3,A,92.2,12.8,No Activity,No,Day,isaac.mwesigwa@student.edu,2023-10-13,0701619846
+S0164,Collins Kiggundu,21,Male,Unknown,Law,2,60.0,38.0,56.0,51.3,D,76.1,14.1,Debate Club,No,Boarding,collins.kiggundu@student.edu,2023-06-29,0701296412
+S0165,Prossy Auma,19,Female,Unknown,Education,1,75.0,86.0,78.0,79.7,B,86.5,14.2,Volunteering,No,Boarding,prossy.auma@student.edu,2024-04-09,0772608614
+S0166,Andrew Kyomuhendo,25,Male,Arua,Business Administration,3,83.0,97.0,99.0,93.0,A,86.2,15.2,Drama,No,Day,andrew.kyomuhendo@student.edu,2023-01-30,0782797611
+S0167,Peter Mugisha,23,Male,Jinja,Computer Science,4,53.0,64.0,65.0,60.7,C,78.9,12.7,Debate Club,No,Boarding,peter.mugisha@student.edu,2024-06-18,0700723695
+S0168,Joan Akello,19,Female,Arua,Business Administration,1,66.0,84.0,77.0,75.7,B,82.4,12.5,Athletics,No,Boarding,joan.akello@student.edu,2023-09-26,0772512572
+S0169,Simon Kato,22,Male,Kampala,Medicine,3,53.0,56.0,56.0,55.0,D,85.7,2.0,No Activity,No,Boarding,simon.kato@student.edu,2024-03-22,0700323293
+S0170,Mary Kato,17,Female,Masaka,Computer Science,2,70.0,83.0,80.0,77.7,B,76.6,19.6,Debate Club,Yes,Day,mary.kato@student.edu,2024-05-23,0700725084
+S0171,Ruth Wasswa,21,Female,Mbarara,Economics,3,79.0,77.0,61.0,72.3,B,93.4,17.4,Chess,No,Day,ruth.wasswa@student.edu,2023-04-18,0772535562
+S0172,Isaac Okello,23,Male,Fort Portal,Education,2,64.0,58.0,72.0,64.7,C,65.5,11.8,Football,Yes,Day,isaac.okello@student.edu,2023-11-19,0700844340
+S0173,Irene Nakato,19,Female,Unknown,Business Administration,1,73.0,87.0,75.0,78.3,B,90.4,15.2,Debate Club,No,Day,irene.nakato@student.edu,2024-03-11,0700293047
+S0174,Henry Auma,19,Male,Gulu,Medicine,3,70.0,81.0,75.0,75.3,B,81.3,19.2,Football,Yes,Day,henry.auma@student.edu,2023-03-22,0782571483
+S0175,Isaac Ssemakula,19,Male,Entebbe,Business Administration,4,77.0,57.0,69.0,67.7,C,79.6,16.8,Debate Club,No,Day,isaac.ssemakula@student.edu,2023-06-28,0751868316
+S0176,Kevin Namukasa,18,Male,Lira,Medicine,3,82.0,77.0,86.0,81.7,A,79.0,15.2,Football,No,Day,kevin.namukasa@student.edu,2024-09-13,0700183216
+S0177,Moses Okello,21,Male,Entebbe,Computer Science,2,55.0,82.0,78.0,71.7,B,85.9,19.8,Football,Yes,Boarding,moses.okello@student.edu,2025-01-05,0772445236
+S0178,Joseph Nakamya,22,Male,Fort Portal,Agriculture,1,72.0,71.0,70.0,71.0,B,85.6,13.3,Debate Club,No,Day,joseph.nakamya@student.edu,2023-03-14,0772294523
+S0179,Emmanuel Tumusiime,24,Male,Entebbe,Education,1,72.0,63.0,50.0,61.7,C,81.4,8.5,Volunteering,Yes,Boarding,emmanuel.tumusiime@student.edu,2023-11-13,0701882561
+S0180,Andrew Tendo,25,Male,Unknown,Law,1,77.0,52.0,71.0,66.7,C,100.0,13.3,Volunteering,No,Day,andrew.tendo@student.edu,2022-10-25,0782133442
+S0181,Kevin Babirye,20,Male,Entebbe,Medicine,3,68.0,93.0,71.0,77.3,B,100.0,20.7,Music,No,Day,kevin.babirye@student.edu,2024-06-01,
+S0182,Patrick Akello,19,Male,Arua,Engineering,2,38.0,67.0,57.0,54.0,D,63.8,8.0,Music,Unknown,Boarding,patrick.akello@student.edu,2024-12-23,0782979888
+S0183,Ivan Nakato,18,Male,Mbale,Engineering,2,64.0,52.0,54.0,56.7,D,80.1,13.3,Chess,Yes,Day,ivan.nakato@student.edu,2023-11-20,0751447810
+S0184,Simon Ssekandi,19,Male,Jinja,Engineering,3,78.0,71.0,84.0,77.7,B,93.3,12.6,Volunteering,No,Boarding,simon.ssekandi@student.edu,2024-11-02,0782277482
+S0185,Edward Kyomuhendo,22,Male,Arua,Agriculture,2,80.0,88.0,75.0,81.0,A,67.9,20.8,No Activity,Yes,Boarding,edward.kyomuhendo@student.edu,2024-10-28,0700103010
+S0186,Andrew Musoke,18,Male,Mbale,Economics,2,75.0,56.0,54.0,61.7,C,79.6,16.1,No Activity,No,Day,andrew.musoke@student.edu,2023-04-05,0700393398
+S0187,Edward Mugisha,22,Male,Fort Portal,Law,1,65.0,66.0,69.0,66.7,C,81.3,12.1,Volunteering,Yes,Boarding,edward.mugisha@student.edu,2023-01-31,0700468539
+S0188,Samuel Wasswa,18,Male,Entebbe,Business Administration,3,85.0,84.0,78.0,82.3,A,91.3,14.6,Chess,No,Day,samuel.wasswa@student.edu,2024-04-25,0782229717
+S0189,Esther Opio,20,Female,Unknown,Agriculture,4,52.0,57.0,64.0,57.7,D,75.7,4.9,Athletics,Yes,Day,esther.opio@student.edu,2022-10-16,0701895664
+S0190,Grace Mutesi,18,Female,Gulu,Agriculture,4,83.0,90.0,84.0,85.7,A,82.9,15.3,Athletics,No,Boarding,grace.mutesi@student.edu,2024-12-25,0772498594
+S0191,Patrick Kato,22,Male,Jinja,Business Administration,3,71.0,71.0,60.0,67.3,C,83.4,15.7,Football,No,Day,patrick.kato@student.edu,2024-07-12,0751906074
+S0192,Martin Nakato,23,Male,Arua,Engineering,4,73.0,66.0,63.0,67.3,C,74.1,12.1,Football,No,Day,martin.nakato@student.edu,2022-10-25,0751961937
+S0193,Daniel Tendo,20,Male,Gulu,Law,1,59.0,38.0,38.0,45.0,F,50.3,22.3,Football,Unknown,Boarding,daniel.tendo@student.edu,2024-06-29,0782192023
+S0194,Prossy Opio,21,Female,Arua,Business Administration,1,53.0,51.0,57.0,53.7,D,85.8,5.8,Football,Yes,Day,prossy.opio@student.edu,2024-10-18,0700839515
+S0195,Doreen Tumusiime,23,Female,Mbale,Medicine,4,91.0,71.0,80.0,80.7,A,91.4,15.1,No Activity,No,Boarding,doreen.tumusiime@student.edu,2023-03-19,
+S0196,Grace Opio,21,Female,Lira,Law,3,35.0,56.0,61.0,50.7,D,95.1,4.1,Drama,No,Day,grace.opio@student.edu,2024-10-20,0751667834
+S0197,Denis Atim,23,Unknown,Masaka,Computer Science,3,75.0,65.0,69.0,69.7,C,81.4,7.5,Debate Club,Yes,Day,denis.atim@student.edu,2023-06-12,0782302402
+S0198,Peter Nakato,24,Male,Kampala,Medicine,3,61.0,67.0,67.0,65.0,C,79.3,9.4,Chess,No,Boarding,peter.nakato@student.edu,2024-11-28,0751481942
+S0199,Ivan Musoke,25,Male,Jinja,Medicine,3,76.0,86.0,96.0,86.0,A,81.4,24.9,Music,Yes,Day,ivan.musoke@student.edu,2024-02-27,0782131753
+S0200,Natasha Okello,17,Female,Gulu,Agriculture,2,68.0,70.0,61.0,66.3,C,72.2,7.5,Volunteering,No,Boarding,natasha.okello@student.edu,2023-09-05,0782360060
+S0201,Agnes Wasswa,21,Female,Gulu,Education,1,89.0,83.0,89.0,87.0,A,100.0,15.1,Football,No,Day,agnes.wasswa@student.edu,2022-09-05,
+S0202,Juliet Lubega,22,Female,Kampala,Agriculture,3,46.0,44.0,50.0,46.7,F,65.5,2.0,Chess,Yes,Day,juliet.lubega@student.edu,2024-03-12,0782136547
+S0203,Doreen Kiggundu,23,Female,Mbale,Education,2,64.0,71.0,77.0,70.7,B,71.5,21.9,Debate Club,Yes,Boarding,doreen.kiggundu@student.edu,2023-05-16,0782165619
+S0204,Ivan Namukasa,21,Male,Mbale,Education,3,85.0,54.0,77.0,72.0,B,77.2,10.5,Drama,No,Day,ivan.namukasa@student.edu,2024-04-21,0700369500
+S0205,Sarah Nakamya,18,Female,Jinja,Medicine,2,65.0,76.0,66.0,69.0,C,81.4,14.05,Chess,No,Boarding,sarah.nakamya@student.edu,2024-07-28,0772883587
+S0206,Kevin Nakamya,19,Male,Jinja,Engineering,4,87.0,71.0,86.0,81.3,A,64.5,29.3,Athletics,Yes,Day,kevin.nakamya@student.edu,2023-01-09,
+S0207,Irene Kiggundu,17,Female,Kampala,Medicine,2,59.0,65.0,67.0,63.7,C,78.4,2.0,Music,No,Boarding,irene.kiggundu@student.edu,2022-09-15,0751480606
+S0208,Moses Kiggundu,25,Male,Fort Portal,Engineering,2,79.0,72.0,81.0,77.3,B,85.4,14.05,Chess,No,Boarding,moses.kiggundu@student.edu,2024-04-20,0751451242
+S0209,Samuel Tendo,23,Male,Kampala,Agriculture,2,96.0,90.0,94.0,93.3,A,87.6,31.1,Drama,Yes,Day,samuel.tendo@student.edu,2023-11-19,0701145702
+S0210,Andrew Kabugo,17,Male,Kampala,Education,1,61.0,71.0,74.0,68.7,C,71.8,16.9,Volunteering,Yes,Boarding,andrew.kabugo@student.edu,2023-09-03,0751882696
+S0211,Henry Kabugo,18,Male,Mbarara,Law,3,82.0,71.0,87.0,80.0,A,86.3,15.9,Volunteering,No,Day,henry.kabugo@student.edu,2022-09-15,0751389019
+S0212,Martin Nansubuga,20,Male,Entebbe,Business Administration,3,78.0,68.0,72.0,72.7,B,82.2,15.0,Football,No,Day,martin.nansubuga@student.edu,2024-12-21,0751103954
+S0213,Susan Nakato,18,Female,Kampala,Computer Science,1,57.0,76.0,75.0,69.3,C,88.8,9.5,Debate Club,Yes,Boarding,susan.nakato@student.edu,2022-09-12,0701944794
+S0214,Susan Babirye,21,Female,Lira,Agriculture,3,64.0,51.0,60.0,58.3,D,85.0,10.5,Debate Club,Yes,Day,susan.babirye@student.edu,2024-12-12,0700125434
+S0215,Samuel Ssemakula,23,Male,Jinja,Economics,4,80.0,72.0,64.0,72.0,B,86.9,14.05,Athletics,Yes,Boarding,samuel.ssemakula@student.edu,2023-05-18,
+S0216,Patience Okello,25,Female,Fort Portal,Engineering,3,54.0,58.0,51.0,54.3,D,63.8,12.9,No Activity,Yes,Boarding,patience.okello@student.edu,2022-11-04,
+S0217,Irene Nakamya,19,Female,Unknown,Business Administration,4,84.0,71.0,72.0,75.7,B,77.4,14.05,Athletics,No,Boarding,irene.nakamya@student.edu,2024-12-28,0782914068
+S0218,Ivan Wasswa,22,Male,Arua,Education,4,70.0,54.0,64.0,62.7,C,81.4,12.9,Music,No,Day,ivan.wasswa@student.edu,2023-01-31,0782928164
+S0219,Sarah Kabugo,20,Female,Mbarara,Computer Science,3,55.0,52.0,49.0,52.0,D,66.5,10.9,Chess,Unknown,Boarding,sarah.kabugo@student.edu,2023-03-19,0751550822
+S0220,Mercy Ssemakula,17,Female,Fort Portal,Medicine,4,79.0,71.0,80.0,76.7,B,94.1,21.4,Athletics,Yes,Boarding,mercy.ssemakula@student.edu,2023-04-23,0782239153
+S0221,Derrick Mutesi,17,Male,Masaka,Agriculture,4,49.0,63.0,50.0,54.0,D,66.6,16.1,Athletics,Yes,Day,derrick.mutesi@student.edu,2023-04-27,0782291825
+S0222,Fred Babirye,22,Male,Lira,Engineering,4,68.0,95.0,70.0,77.7,B,100.0,14.05,Debate Club,No,Boarding,fred.babirye@student.edu,2023-07-08,0700941553
+S0223,Mercy Nalubega,25,Female,Jinja,Law,2,60.0,86.0,86.0,77.3,B,81.4,23.2,Football,No,Boarding,mercy.nalubega@student.edu,2022-08-02,0751962721
+S0224,Prossy Nabirye,23,Female,Gulu,Education,1,72.0,71.0,67.0,70.0,B,81.4,14.5,Debate Club,Yes,Boarding,prossy.nabirye@student.edu,2023-05-15,0772736752
+S0225,Derrick Kyomuhendo,17,Male,Mbarara,Education,4,68.0,83.0,74.0,75.0,B,100.0,21.2,No Activity,No,Day,derrick.kyomuhendo@student.edu,2023-02-25,0772443723
+S0226,Stella Opio,25,Female,Mbale,Medicine,1,66.0,72.0,80.0,72.7,B,81.7,10.0,Music,No,Boarding,stella.opio@student.edu,2024-02-12,0751583164
+S0227,Fred Mugisha,19,Male,Mbale,Economics,1,69.0,66.0,68.0,67.7,C,81.4,18.4,Debate Club,Yes,Boarding,fred.mugisha@student.edu,2024-05-27,0751921908
+S0228,Diana Nakato,21,Female,Jinja,Agriculture,3,58.0,47.0,59.0,54.7,D,98.9,18.2,Volunteering,Yes,Boarding,diana.nakato@student.edu,2023-12-11,0701182853
+S0229,Daniel Auma,22,Male,Kampala,Business Administration,3,74.0,68.0,75.0,72.3,B,74.1,28.2,Chess,No,Day,daniel.auma@student.edu,2023-01-09,0701306896
+S0230,David Auma,22,Male,Masaka,Economics,1,88.0,75.0,64.0,75.7,B,70.7,18.9,Athletics,Yes,Boarding,david.auma@student.edu,2023-04-13,0782889457
+S0231,Kevin Ochieng,18,Male,Mbarara,Agriculture,2,61.0,66.0,74.0,67.0,C,100.0,12.2,Football,Yes,Boarding,kevin.ochieng@student.edu,2023-07-05,0772359320
+S0232,Collins Auma,19,Male,Mbarara,Education,4,76.0,74.0,77.0,75.7,B,81.3,12.4,Volunteering,No,Boarding,collins.auma@student.edu,2024-02-28,0782167877
+S0233,Doreen Opio,17,Female,Entebbe,Law,1,46.0,45.0,49.0,46.7,F,65.2,14.05,Football,No,Boarding,doreen.opio@student.edu,2023-11-05,0700605088
+S0234,Ronald Mwesigwa,24,Male,Masaka,Education,4,78.0,73.0,59.0,70.0,B,83.3,14.05,Debate Club,No,Boarding,ronald.mwesigwa@student.edu,2024-11-04,0701671071
+S0235,Martin Nakamya,25,Male,Mbale,Medicine,1,76.0,75.0,73.0,74.7,B,97.1,16.0,Volunteering,Yes,Day,martin.nakamya@student.edu,2023-04-24,0751268498
+S0236,Peter Babirye,21,Male,Lira,Business Administration,1,83.0,100.0,85.0,89.3,A,91.0,23.8,Drama,Yes,Boarding,peter.babirye@student.edu,2023-10-11,0782210332
+S0237,Daniel Nalubega,24,Male,Lira,Law,3,98.0,97.0,72.0,89.0,A,94.1,20.3,Drama,Yes,Boarding,daniel.nalubega@student.edu,2023-12-20,
+S0238,Faith Ssekandi,23,Female,Masaka,Business Administration,3,84.0,86.0,96.0,88.7,A,81.4,21.3,Debate Club,Yes,Boarding,faith.ssekandi@student.edu,2024-01-22,0701188166
+S0239,Martin Atim,21,Male,Mbarara,Computer Science,1,47.0,46.0,51.0,48.0,F,100.0,6.7,Drama,No,Day,martin.atim@student.edu,2023-01-04,0772201106
+S0240,Winnie Byaruhanga,21,Female,Arua,Engineering,4,71.0,71.0,90.0,77.3,B,76.8,14.0,Debate Club,No,Day,winnie.byaruhanga@student.edu,2022-08-09,0782622689
+S0241,Simon Musoke,19,Male,Masaka,Law,3,86.0,81.0,92.0,86.3,A,100.0,16.6,Volunteering,No,Boarding,simon.musoke@student.edu,2024-08-29,0782281604
+S0242,David Lubega,22,Male,Entebbe,Education,3,62.0,59.0,57.0,59.3,D,86.8,10.0,Volunteering,Yes,Boarding,david.lubega@student.edu,2023-11-25,0772239388
+S0243,Brenda Nansubuga,24,Female,Arua,Business Administration,2,65.0,68.0,69.0,67.3,C,73.9,15.6,Music,No,Boarding,brenda.nansubuga@student.edu,2024-04-04,0782583313
+S0244,Ivan Auma,24,Male,Jinja,Computer Science,2,61.0,65.0,65.0,63.7,C,67.4,9.3,Debate Club,Yes,Day,ivan.auma@student.edu,2023-10-03,0701806854
+S0245,Joan Ochieng,23,Female,Unknown,Engineering,3,59.0,59.0,66.0,61.3,C,89.9,12.6,Debate Club,No,Day,joan.ochieng@student.edu,2024-09-05,0772884310
+S0246,Hellen Mugisha,20,Female,Arua,Business Administration,4,53.0,50.0,42.0,48.3,F,83.5,14.8,Debate Club,No,Day,hellen.mugisha@student.edu,2024-10-31,0701988130
+S0247,Joseph Nansubuga,19,Male,Fort Portal,Law,4,80.0,79.0,92.0,83.7,A,70.6,13.2,Football,No,Day,joseph.nansubuga@student.edu,2023-05-26,0700917627
+S0248,Irene Mwesigwa,20,Female,Masaka,Business Administration,3,64.0,63.0,100.0,75.7,B,69.7,14.05,No Activity,No,Day,irene.mwesigwa@student.edu,2023-07-15,0751408052
+S0249,Doreen Akello,18,Female,Fort Portal,Medicine,4,65.0,67.0,76.0,69.3,C,76.7,10.3,Volunteering,No,Day,doreen.akello@student.edu,2024-01-02,0751694421
+S0250,Prossy Kyomuhendo,24,Female,Mbarara,Economics,3,60.0,60.0,55.0,58.3,D,63.7,9.1,Debate Club,Yes,Day,prossy.kyomuhendo@student.edu,2024-08-23,0751491088
+S0251,Patience Tendo,25,Female,Entebbe,Business Administration,2,72.0,69.0,82.0,74.3,B,68.9,19.5,Drama,Yes,Boarding,patience.tendo@student.edu,2022-12-22,0751873919
+S0252,Timothy Nakato,23,Male,Mbarara,Education,3,72.0,70.0,69.0,70.3,B,78.1,6.1,Music,Yes,Day,timothy.nakato@student.edu,2024-05-02,0751308865
+S0253,Fred Nakato,22,Male,Mbarara,Computer Science,1,79.0,67.0,64.0,70.0,B,87.1,13.6,Football,Yes,Boarding,fred.nakato@student.edu,2023-02-27,0782359448
+S0254,Brenda Kabugo,21,Female,Masaka,Education,2,72.0,66.0,75.0,71.0,B,70.3,15.7,Chess,Yes,Boarding,brenda.kabugo@student.edu,2023-03-20,0772357257
+S0255,Winnie Musoke,24,Female,Entebbe,Agriculture,3,65.0,67.0,63.0,65.0,C,94.9,12.4,Music,Yes,Boarding,winnie.musoke@student.edu,2024-06-19,0772260769
+S0256,Brenda Ochieng,25,Female,Lira,Law,3,55.0,85.0,77.0,72.3,B,82.1,16.7,Chess,Yes,Boarding,brenda.ochieng@student.edu,2023-10-23,0751706371
+S0257,Daniel Nansubuga,20,Male,Entebbe,Business Administration,2,77.0,71.0,68.0,72.0,B,81.4,11.1,Football,No,Day,daniel.nansubuga@student.edu,2022-09-14,0772442190
+S0258,Ivan Akello,22,Male,Kampala,Agriculture,3,67.0,72.0,80.0,73.0,B,47.4,15.0,Athletics,Yes,Boarding,ivan.akello@student.edu,2024-01-04,0700515309
+S0259,Stella Mwesigwa,19,Female,Mbale,Law,1,62.0,65.0,73.0,66.7,C,77.7,7.7,Drama,Yes,Boarding,stella.mwesigwa@student.edu,2024-10-23,0751357896
+S0260,Emmanuel Nansubuga,22,Male,Jinja,Engineering,2,60.0,71.0,72.0,67.7,C,73.7,14.0,Music,Yes,Boarding,emmanuel.nansubuga@student.edu,2023-10-15,0701651874
+S0261,Martin Mutesi,23,Male,Masaka,Law,2,61.0,57.0,63.0,60.3,C,88.1,4.7,Athletics,No,Boarding,martin.mutesi@student.edu,2023-01-24,0772781197
+S0262,Patrick Ssemakula,19,Male,Masaka,Education,2,53.0,56.0,66.0,58.3,D,87.3,7.7,Chess,Yes,Boarding,patrick.ssemakula@student.edu,2024-05-01,0700785062
+S0263,Allan Nakamya,20,Male,Gulu,Economics,3,66.0,71.0,60.0,65.7,C,71.0,21.1,Debate Club,Yes,Boarding,allan.nakamya@student.edu,2023-10-02,0782138821
+S0264,Gloria Babirye,23,Female,Gulu,Economics,1,81.0,73.0,86.0,80.0,A,86.5,17.7,Chess,No,Boarding,gloria.babirye@student.edu,2023-12-31,0700104710
+S0265,Samuel Nakamya,17,Male,Entebbe,Economics,2,50.0,55.0,56.0,53.7,D,67.0,2.0,No Activity,Yes,Boarding,samuel.nakamya@student.edu,2022-12-23,0782958891
+S0266,Moses Tumusiime,19,Male,Kampala,Computer Science,4,85.0,84.0,85.0,84.7,A,78.7,18.2,Chess,No,Boarding,moses.tumusiime@student.edu,2022-08-12,0772981387
+S0267,Prossy Tumusiime,25,Female,Arua,Agriculture,2,89.0,71.0,71.0,77.0,B,100.0,12.2,Drama,No,Boarding,prossy.tumusiime@student.edu,2024-12-22,0782492037
+S0268,Ronald Akello,23,Male,Kampala,Economics,2,64.0,73.0,86.0,74.3,B,81.9,14.1,Athletics,No,Day,ronald.akello@student.edu,2023-01-08,0700407943
+S0269,Racheal Babirye,20,Female,Fort Portal,Medicine,3,72.0,80.0,71.0,74.3,B,91.3,25.5,Drama,Yes,Boarding,racheal.babirye@student.edu,2024-10-17,0772225007
+S0270,Joel Mwesigwa,21,Male,Gulu,Economics,3,83.0,70.0,68.0,73.7,B,61.9,20.1,Music,No,Day,joel.mwesigwa@student.edu,2024-01-31,
+S0271,David Kyomuhendo,17,Male,Mbarara,Law,1,75.0,75.0,75.0,75.0,B,80.8,17.0,Volunteering,No,Boarding,david.kyomuhendo@student.edu,2022-10-09,0701968142
+S0272,Susan Ssekandi,17,Female,Mbarara,Education,1,79.0,83.0,78.0,80.0,A,98.4,2.0,Volunteering,Yes,Day,susan.ssekandi@student.edu,2023-07-30,0701303593
+S0273,Patrick Mwesigwa,24,Male,Gulu,Law,1,100.0,96.0,100.0,98.7,A,88.1,23.3,Debate Club,Yes,Day,patrick.mwesigwa@student.edu,2024-03-28,0700490318
+S0274,Brenda Nakato,20,Unknown,Kampala,Computer Science,2,74.0,79.0,78.0,77.0,B,74.9,10.1,Athletics,Yes,Boarding,brenda.nakato@student.edu,2022-09-19,0701286393
+S0275,Peter Kato,24,Male,Entebbe,Engineering,3,62.0,56.0,54.0,57.3,D,100.0,5.4,Athletics,Yes,Boarding,peter.kato@student.edu,2024-11-07,0782732335
+S0276,Susan Nalubega,20,Female,Lira,Medicine,4,76.0,75.0,84.0,78.3,B,77.9,16.5,Debate Club,No,Boarding,susan.nalubega@student.edu,2023-08-02,
+S0277,Juliet Nakamya,25,Female,Masaka,Agriculture,1,62.0,58.0,75.0,65.0,C,69.1,12.7,Debate Club,Yes,Boarding,juliet.nakamya@student.edu,2023-12-04,0700210918
+S0278,Kevin Nalubega,18,Male,Entebbe,Business Administration,2,53.0,52.0,67.0,57.3,D,68.1,12.9,Football,Yes,Day,kevin.nalubega@student.edu,2023-10-11,0701844180
+S0279,David Atim,18,Male,Gulu,Computer Science,2,76.0,74.0,84.0,78.0,B,94.7,18.5,Chess,Yes,Day,david.atim@student.edu,2024-08-05,0701466686
+S0280,Daniel Lubega,24,Male,Kampala,Education,4,45.0,71.0,56.0,57.3,D,83.3,12.0,No Activity,Yes,Boarding,daniel.lubega@student.edu,2024-05-09,0772139273
+S0281,Daniel Ochieng,18,Male,Masaka,Agriculture,2,62.0,59.0,59.0,60.0,C,74.4,13.2,Football,No,Boarding,daniel.ochieng@student.edu,2022-11-01,0751456533
+S0282,Esther Kato,19,Female,Mbale,Law,3,36.0,56.0,41.0,44.3,F,73.9,7.8,Volunteering,No,Boarding,esther.kato@student.edu,2023-12-09,0772146311
+S0283,Simon Kyomuhendo,20,Male,Kampala,Engineering,3,76.0,82.0,77.0,78.3,B,73.6,19.1,Drama,Yes,Boarding,simon.kyomuhendo@student.edu,2024-11-04,0772367296
+S0284,Daniel Nakamya,22,Male,Jinja,Engineering,3,57.0,69.0,66.0,64.0,C,94.5,10.5,Drama,No,Day,daniel.nakamya@student.edu,2024-06-21,
+S0285,Emmanuel Tendo,21,Male,Arua,Business Administration,4,77.0,65.0,75.0,72.3,B,74.4,12.2,Drama,Yes,Boarding,emmanuel.tendo@student.edu,2024-06-19,0772954320
+S0286,Derrick Nakato,22,Male,Kampala,Agriculture,4,74.0,71.0,69.0,71.3,B,61.1,20.0,No Activity,No,Day,derrick.nakato@student.edu,2024-11-24,0700958608
+S0287,Prossy Musoke,19,Female,Entebbe,Medicine,2,100.0,100.0,94.0,98.0,A,92.3,21.4,Volunteering,No,Boarding,prossy.musoke@student.edu,2024-02-11,0751528862
+S0288,Isaac Opio,18,Male,Lira,Medicine,1,66.0,57.0,48.0,57.0,D,73.1,12.6,Athletics,No,Day,isaac.opio@student.edu,2024-04-30,0751294138
+S0289,Emmanuel Mwesigwa,23,Male,Gulu,Engineering,1,79.0,69.0,85.0,77.7,B,91.4,18.0,Chess,No,Boarding,emmanuel.mwesigwa@student.edu,2023-11-05,0701427360
+S0290,Faith Atim,21,Female,Kampala,Law,1,86.0,100.0,81.0,89.0,A,85.1,15.3,Football,No,Boarding,faith.atim@student.edu,2023-02-28,0700313288
+S0291,Agnes Nalubega,25,Female,Kampala,Agriculture,2,50.0,65.0,52.0,55.7,D,62.9,11.1,No Activity,No,Boarding,agnes.nalubega@student.edu,2022-11-14,0700933912
+S0292,Ronald Atim,21,Male,Entebbe,Computer Science,4,70.0,73.0,57.0,66.7,C,81.1,13.4,Drama,No,Day,ronald.atim@student.edu,2022-10-17,0782674666
+S0293,Natasha Ssekandi,18,Female,Kampala,Computer Science,4,80.0,54.0,76.0,70.0,B,91.9,8.5,Music,No,Boarding,natasha.ssekandi@student.edu,2024-01-19,0782166344
+S0294,Winnie Nalubega,19,Female,Kampala,Education,3,81.0,62.0,55.0,66.0,C,77.5,8.8,Volunteering,Yes,Boarding,winnie.nalubega@student.edu,2022-10-07,0782206312
+S0295,Patrick Auma,19,Male,Fort Portal,Education,4,72.0,65.0,80.0,72.3,B,64.1,12.8,Chess,No,Day,patrick.auma@student.edu,2024-02-13,0782796282
+S0296,Andrew Namukasa,25,Male,Jinja,Engineering,2,76.0,98.0,76.0,83.3,A,75.2,22.7,Chess,Yes,Day,andrew.namukasa@student.edu,2023-12-04,0701262059
+S0297,Brian Mwesigwa,22,Male,Mbarara,Business Administration,4,76.0,86.0,72.0,78.0,B,75.5,23.4,Debate Club,Yes,Day,brian.mwesigwa@student.edu,2023-09-21,0701195580
+S0298,Diana Musoke,20,Female,Mbale,Engineering,2,53.0,50.0,61.0,54.7,D,77.7,8.8,Volunteering,No,Boarding,diana.musoke@student.edu,2022-09-03,
+S0299,Samuel Atim,20,Male,Mbarara,Business Administration,4,78.0,68.0,46.0,64.0,C,82.2,13.0,Debate Club,No,Boarding,samuel.atim@student.edu,2023-06-28,0751529694
+S0300,Susan Byaruhanga,21,Female,Masaka,Computer Science,1,50.0,67.0,54.0,57.0,D,64.6,7.0,Football,No,Boarding,susan.byaruhanga@student.edu,2024-12-07,0751800250
+S0301,Peter Ochieng,25,Male,Gulu,Education,1,62.0,62.0,71.0,65.0,C,68.5,11.4,Athletics,Yes,Boarding,peter.ochieng@student.edu,2022-10-08,0751538142
+S0302,Mercy Ochieng,19,Female,Fort Portal,Agriculture,4,93.0,92.0,78.0,87.7,A,93.9,17.8,Chess,No,Day,mercy.ochieng@student.edu,2023-03-19,0700123456
+S0303,Edward Atim,24,Male,Lira,Law,3,73.0,78.0,75.0,75.3,B,74.2,21.8,Football,No,Day,edward.atim@student.edu,2024-03-30,0701474532
+S0304,Prossy Kiggundu,17,Female,Fort Portal,Education,3,72.0,79.0,84.0,78.3,B,65.9,10.5,Drama,No,Boarding,prossy.kiggundu@student.edu,2024-04-29,0782536674
+S0305,Daniel Okello,21,Male,Lira,Economics,4,62.0,67.0,72.0,67.0,C,67.9,14.1,Volunteering,No,Day,daniel.okello@student.edu,2024-09-02,0700903904
+S0306,Peter Kyomuhendo,21,Male,Arua,Education,1,76.0,82.0,74.0,77.3,B,83.6,15.9,Chess,Yes,Day,peter.kyomuhendo@student.edu,2024-02-25,0751775784
+S0307,Henry Kato,19,Male,Fort Portal,Business Administration,2,74.0,73.0,65.0,70.7,B,100.0,11.9,Volunteering,Yes,Boarding,henry.kato@student.edu,2024-12-10,0772509711
+S0308,Mary Ssemakula,21,Female,Entebbe,Economics,4,60.0,61.0,51.0,57.3,D,63.7,12.6,Drama,No,Boarding,mary.ssemakula@student.edu,2022-10-18,0782313560
+S0309,Natasha Musoke,22,Female,Mbarara,Computer Science,4,62.0,52.0,53.0,55.7,D,65.2,13.0,Football,Yes,Boarding,natasha.musoke@student.edu,2024-12-24,0700555254
+S0310,Timothy Mutesi,23,Male,Entebbe,Education,3,93.0,80.0,76.0,83.0,A,69.3,22.8,Drama,No,Day,timothy.mutesi@student.edu,2023-10-02,0772544339
+S0311,Fred Opio,22,Male,Kampala,Engineering,1,62.0,69.0,79.0,70.0,B,85.9,10.6,Athletics,Yes,Boarding,fred.opio@student.edu,2024-03-11,0700960218
+S0312,Susan Tendo,23,Female,Mbale,Business Administration,3,61.0,56.0,59.0,58.7,D,65.4,10.4,Debate Club,No,Day,susan.tendo@student.edu,2023-09-05,0700525950
+S0313,Winnie Lubega,25,Female,Gulu,Agriculture,4,70.0,85.0,67.0,74.0,B,84.3,16.8,Football,No,Boarding,winnie.lubega@student.edu,2023-08-05,0701482444
+S0314,Susan Kabugo,21,Female,Lira,Engineering,3,86.0,93.0,90.0,89.7,A,87.3,19.2,Music,No,Boarding,susan.kabugo@student.edu,2024-04-26,0782910606
+S0315,Christine Opio,19,Female,Kampala,Business Administration,2,72.0,67.0,66.0,68.3,C,82.9,15.6,Chess,No,Day,christine.opio@student.edu,2023-09-15,0772236288
+S0316,Fred Nalubega,21,Male,Entebbe,Education,3,75.0,55.0,66.0,65.3,C,76.7,10.8,Debate Club,Yes,Boarding,fred.nalubega@student.edu,2023-08-16,0700154206
+S0317,Brian Babirye,25,Male,Jinja,Business Administration,2,82.0,67.0,53.0,67.3,C,67.4,12.0,Drama,No,Boarding,brian.babirye@student.edu,2024-12-13,0701249418
+S0318,David Ssemakula,23,Male,Arua,Law,1,57.0,70.0,53.0,60.0,C,75.3,15.7,Drama,No,Day,david.ssemakula@student.edu,2024-01-03,0782193355
+S0319,Derrick Mwesigwa,21,Male,Lira,Economics,1,53.0,46.0,40.0,46.3,F,92.4,2.0,Music,Yes,Day,derrick.mwesigwa@student.edu,2024-06-23,0701752418
+S0320,Brenda Kiggundu,19,Female,Mbale,Engineering,3,65.0,59.0,65.0,63.0,C,79.2,14.4,Football,No,Day,brenda.kiggundu@student.edu,2024-03-29,0751873061
+S0321,Prossy Lubega,18,Female,Mbale,Medicine,4,59.0,74.0,65.0,66.0,C,71.9,17.6,Volunteering,No,Boarding,prossy.lubega@student.edu,2024-12-13,0701280025
+S0322,Samuel Auma,18,Male,Entebbe,Business Administration,1,46.0,60.0,68.0,58.0,D,70.8,14.05,Volunteering,No,Boarding,samuel.auma@student.edu,2024-07-20,
+S0323,Joseph Atim,19,Male,Mbale,Education,2,71.0,71.0,62.0,68.0,C,75.0,14.05,Drama,No,Boarding,joseph.atim@student.edu,2023-09-11,0751269675
+S0324,Simon Okello,25,Male,Mbale,Business Administration,2,75.0,98.0,88.0,87.0,A,81.4,12.3,Drama,Yes,Day,simon.okello@student.edu,2023-02-01,0701280129
+S0325,Mercy Musoke,23,Female,Mbale,Agriculture,4,79.0,81.0,82.0,80.7,A,71.3,17.6,Debate Club,No,Day,mercy.musoke@student.edu,2023-01-29,0700214077
+S0326,Andrew Okello,19,Male,Arua,Agriculture,4,93.0,71.0,69.0,77.7,B,88.4,13.5,Debate Club,No,Boarding,andrew.okello@student.edu,2024-01-29,0782614336
+S0327,Winnie Akello,20,Female,Masaka,Law,4,61.0,58.0,66.0,61.7,C,81.4,9.2,No Activity,Yes,Boarding,winnie.akello@student.edu,2024-09-19,0772416266
+S0328,Irene Ssekandi,18,Female,Entebbe,Education,3,72.0,61.0,76.0,69.7,C,77.3,14.5,No Activity,No,Day,irene.ssekandi@student.edu,2023-04-18,0772977964
+S0329,Susan Ochieng,24,Female,Gulu,Education,4,86.0,78.0,71.0,78.3,B,62.1,14.05,No Activity,No,Day,susan.ochieng@student.edu,2022-09-14,0700606185
+S0330,Fred Nabirye,17,Male,Gulu,Computer Science,4,78.0,87.0,72.0,79.0,B,94.4,17.5,Football,Yes,Day,fred.nabirye@student.edu,2023-06-08,0751155967
+S0331,Joan Tumusiime,20,Female,Unknown,Economics,2,61.0,71.0,73.0,68.3,C,89.3,2.6,Volunteering,No,Day,joan.tumusiime@student.edu,2023-05-04,0701767279
+S0332,Joan Atim,22,Female,Masaka,Medicine,3,79.0,68.0,85.0,77.3,B,82.2,11.0,Volunteering,No,Boarding,joan.atim@student.edu,2024-10-20,0782190486
+S0333,Mary Ochieng,23,Female,Masaka,Law,3,44.0,61.0,60.0,55.0,D,93.8,11.1,Volunteering,No,Boarding,mary.ochieng@student.edu,2023-10-08,0701821647
+S0334,Gloria Musoke,23,Female,Masaka,Computer Science,2,71.0,62.0,60.0,64.3,C,80.4,6.0,No Activity,Yes,Day,gloria.musoke@student.edu,2023-05-02,0772771428
+S0335,Esther Auma,24,Female,Mbarara,Business Administration,2,79.0,87.0,81.0,82.3,A,80.6,9.5,Football,Yes,Day,esther.auma@student.edu,2023-02-01,0772751221
+S0336,Joan Ssemakula,19,Female,Mbale,Education,3,43.0,55.0,65.0,54.3,D,54.5,16.9,Debate Club,Yes,Boarding,joan.ssemakula@student.edu,2024-05-23,0782744590
+S0337,Patrick Kiggundu,22,Male,Jinja,Economics,3,67.0,74.0,59.0,66.7,C,91.0,12.7,Football,Yes,Boarding,patrick.kiggundu@student.edu,2022-11-30,0772969466
+S0338,Timothy Lubega,18,Male,Jinja,Computer Science,3,66.0,53.0,75.0,64.7,C,85.7,15.4,No Activity,No,Boarding,timothy.lubega@student.edu,2023-09-11,0782291853
+S0339,Edward Opio,23,Male,Fort Portal,Economics,4,53.0,73.0,70.0,65.3,C,69.9,14.8,Football,No,Day,edward.opio@student.edu,2022-08-19,0701328733
+S0340,Winnie Nakato,18,Female,Fort Portal,Medicine,3,68.0,81.0,82.0,77.0,B,93.6,17.2,Drama,No,Day,winnie.nakato@student.edu,2024-12-19,0700519163
+S0341,Irene Mugisha,24,Unknown,Gulu,Economics,2,79.0,68.0,88.0,78.3,B,84.7,14.3,Athletics,Yes,Day,irene.mugisha@student.edu,2023-04-05,0701264080
+S0342,Sarah Opio,17,Female,Arua,Medicine,1,62.0,71.0,57.0,63.3,C,86.2,22.5,Football,Yes,Boarding,sarah.opio@student.edu,2022-08-06,0782476656
+S0343,Gloria Okello,24,Female,Lira,Engineering,2,71.0,64.0,82.0,72.3,B,80.1,11.0,Football,Yes,Day,gloria.okello@student.edu,2024-05-07,0763855021
+S0344,Diana Tendo,20,Female,Arua,Engineering,2,83.0,75.0,100.0,86.0,A,62.4,18.9,Chess,Yes,Day,diana.tendo@student.edu,2024-11-16,0772860094
+S0345,Kevin Mugisha,18,Male,Jinja,Business Administration,2,68.0,65.0,75.0,69.3,C,82.3,10.4,Volunteering,Yes,Day,kevin.mugisha@student.edu,2023-11-23,0772143095
+S0346,Ruth Okello,17,Female,Jinja,Medicine,1,71.0,61.0,50.0,60.7,C,77.7,6.2,Debate Club,No,Day,ruth.okello@student.edu,2023-01-05,
+S0347,Faith Kato,17,Female,Mbarara,Business Administration,4,66.0,63.0,77.0,68.7,C,78.1,12.3,Football,No,Day,faith.kato@student.edu,2023-09-05,0700800340
+S0348,Christine Lubega,20,Female,Kampala,Computer Science,1,58.0,72.0,78.0,69.3,C,89.4,24.0,Chess,Unknown,Day,christine.lubega@student.edu,2023-04-04,0751223449
+S0349,Juliet Opio,24,Female,Mbarara,Economics,1,76.0,59.0,64.0,66.3,C,80.4,2.0,Chess,No,Day,juliet.opio@student.edu,2022-10-08,0782728642
+S0350,Faith Mwesigwa,18,Female,Lira,Computer Science,2,82.0,90.0,97.0,89.7,A,98.0,19.7,Volunteering,Yes,Day,faith.mwesigwa@student.edu,2023-03-27,0782676771
+S0351,Brenda Namukasa,24,Female,Lira,Economics,3,90.0,86.0,83.0,86.3,A,90.0,13.4,Volunteering,Yes,Boarding,brenda.namukasa@student.edu,2022-11-11,0751780555
+S0352,Andrew Babirye,19,Male,Kampala,Agriculture,1,73.0,68.0,78.0,73.0,B,69.6,17.8,Music,Unknown,Boarding,andrew.babirye@student.edu,2024-07-18,
+S0353,Hellen Byaruhanga,19,Female,Lira,Business Administration,4,61.0,69.0,72.0,67.3,C,85.4,13.8,Athletics,No,Day,hellen.byaruhanga@student.edu,2023-10-25,0701361366
+S0354,Martin Mwesigwa,17,Male,Lira,Computer Science,2,73.0,69.0,77.0,73.0,B,88.8,17.7,Athletics,No,Day,martin.mwesigwa@student.edu,2024-10-31,0728370964
+S0355,Joan Tendo,22,Female,Gulu,Medicine,1,72.0,84.0,78.0,78.0,B,84.9,12.2,Football,No,Day,joan.tendo@student.edu,2022-10-28,0751568492
+S0356,Sarah Ssemakula,23,Female,Mbarara,Engineering,4,72.0,81.0,75.0,76.0,B,81.4,10.1,Chess,Yes,Day,sarah.ssemakula@student.edu,2022-10-31,0701559646
+S0357,Linda Mwesigwa,20,Female,Lira,Business Administration,3,66.0,79.0,72.0,72.3,B,76.3,17.8,Athletics,No,Boarding,linda.mwesigwa@student.edu,2023-10-14,0772124510
+S0358,Stella Ssekandi,21,Female,Entebbe,Engineering,4,100.0,91.0,89.0,93.3,A,92.2,17.1,Athletics,Yes,Day,stella.ssekandi@student.edu,2022-08-17,
+S0359,Fred Kyomuhendo,19,Male,Masaka,Law,3,79.0,93.0,80.0,84.0,A,64.8,14.05,Volunteering,No,Boarding,fred.kyomuhendo@student.edu,2023-12-08,0782587874
+S0360,Hellen Auma,25,Female,Gulu,Computer Science,4,72.0,75.0,85.0,77.3,B,79.9,17.0,Debate Club,No,Boarding,hellen.auma@student.edu,2023-08-16,0772568523
+S0361,Joan Babirye,19,Female,Kampala,Law,2,59.0,73.0,72.0,68.0,C,100.0,12.1,Debate Club,Unknown,Boarding,joan.babirye@student.edu,2024-05-07,0701917862
+S0362,Prossy Ssekandi,17,Female,Lira,Engineering,3,88.0,91.0,72.0,83.7,A,89.8,19.2,Athletics,No,Day,prossy.ssekandi@student.edu,2022-11-13,0782977181
+S0363,Collins Kyomuhendo,21,Male,Arua,Economics,3,84.0,87.0,89.0,86.7,A,72.2,14.8,Chess,Yes,Boarding,collins.kyomuhendo@student.edu,2024-03-28,0772949901
+S0364,Isaac Auma,25,Male,Mbarara,Medicine,3,86.0,74.0,89.0,83.0,A,98.4,15.3,Drama,Yes,Boarding,isaac.auma@student.edu,2022-10-13,0782519789
+S0365,Denis Auma,18,Unknown,Fort Portal,Law,2,65.0,62.0,59.0,62.0,C,65.7,14.05,Volunteering,No,Day,denis.auma@student.edu,2023-10-03,0700170381
+S0366,Brenda Akello,21,Female,Fort Portal,Agriculture,1,79.0,83.0,89.0,83.7,A,87.4,14.05,Debate Club,Yes,Day,brenda.akello@student.edu,2024-06-26,0772475993
+S0367,Ronald Nansubuga,25,Male,Unknown,Economics,1,71.0,67.0,66.0,68.0,C,96.6,10.7,Debate Club,Yes,Day,ronald.nansubuga@student.edu,2023-05-23,0782483078
+S0368,Racheal Kyomuhendo,24,Female,Gulu,Education,3,56.0,60.0,60.0,58.7,D,87.2,9.6,Athletics,Yes,Boarding,racheal.kyomuhendo@student.edu,2023-02-23,0700941253
+S0369,Joan Nansubuga,20,Female,Fort Portal,Education,1,72.0,68.0,81.0,73.7,B,83.3,7.0,Athletics,Yes,Boarding,joan.nansubuga@student.edu,2023-02-07,0782628840
+S0370,Emmanuel Kato,17,Male,Mbale,Computer Science,3,70.0,61.0,77.0,69.3,C,64.1,16.2,Drama,No,Day,emmanuel.kato@student.edu,2023-08-22,0701789014
+S0371,Derrick Lubega,19,Male,Mbale,Business Administration,2,57.0,64.0,79.0,66.7,C,58.6,10.7,Chess,Yes,Boarding,derrick.lubega@student.edu,2024-02-01,0700142626
+S0372,Joel Nabirye,22,Male,Masaka,Business Administration,4,88.0,86.0,90.0,88.0,A,67.8,25.1,Volunteering,No,Boarding,joel.nabirye@student.edu,2023-07-09,0772186235
+S0373,Ronald Ssekandi,22,Male,Entebbe,Medicine,4,62.0,69.0,67.0,66.0,C,94.5,8.8,Debate Club,Yes,Day,ronald.ssekandi@student.edu,2023-03-30,0751915410
+S0374,Mary Atim,19,Female,Entebbe,Computer Science,4,77.0,70.0,68.0,71.7,B,74.4,4.2,No Activity,No,Day,mary.atim@student.edu,2024-10-23,0701183852
+S0375,Grace Mwesigwa,18,Female,Gulu,Law,2,65.0,75.0,77.0,72.3,B,75.2,11.9,Chess,Yes,Day,grace.mwesigwa@student.edu,2023-04-23,0700888590
+S0376,Moses Kabugo,17,Male,Masaka,Economics,2,72.0,70.0,55.0,65.7,C,81.4,13.2,Chess,Yes,Boarding,moses.kabugo@student.edu,2024-06-06,0701496217
+S0377,Samuel Kabugo,22,Male,Jinja,Economics,4,100.0,98.0,98.0,98.7,A,83.9,18.2,Chess,No,Day,samuel.kabugo@student.edu,2024-01-10,0772127112
+S0378,Kevin Nansubuga,18,Male,Fort Portal,Medicine,3,50.0,66.0,72.0,62.7,C,63.1,16.6,Football,No,Boarding,kevin.nansubuga@student.edu,2024-06-03,0700743955
+S0379,Brian Auma,24,Male,Entebbe,Engineering,4,78.0,67.0,82.0,75.7,B,65.7,17.3,Football,No,Day,brian.auma@student.edu,2024-12-15,0700303116
+S0380,Winnie Ssemakula,20,Female,Fort Portal,Law,4,73.0,79.0,65.0,72.3,B,78.6,23.3,Athletics,No,Boarding,winnie.ssemakula@student.edu,2023-02-15,
+S0381,Mary Mwesigwa,24,Female,Entebbe,Economics,1,74.0,79.0,79.0,77.3,B,81.9,21.0,No Activity,Yes,Boarding,mary.mwesigwa@student.edu,2023-11-12,0751950389
+S0382,Mary Nabirye,18,Female,Masaka,Computer Science,4,55.0,71.0,70.0,65.3,C,84.1,10.1,No Activity,No,Day,mary.nabirye@student.edu,2025-01-13,0772819463
+S0383,Susan Opio,23,Female,Fort Portal,Engineering,4,55.0,71.0,64.0,63.3,C,89.3,14.8,Drama,No,Boarding,susan.opio@student.edu,2023-03-01,0772168698
+S0384,Simon Auma,24,Male,Mbale,Education,4,77.0,68.0,70.0,71.7,B,75.5,12.7,Chess,Yes,Day,simon.auma@student.edu,2024-01-28,0751740097
+S0385,Isaac Kabugo,22,Male,Kampala,Medicine,1,72.0,64.0,56.0,64.0,C,83.6,5.6,Music,Yes,Boarding,isaac.kabugo@student.edu,2024-01-16,0751266479
+S0386,Kevin Kato,17,Male,Arua,Computer Science,1,47.0,53.0,66.0,55.3,D,58.8,16.9,Chess,No,Boarding,kevin.kato@student.edu,2024-11-12,0751743334
+S0387,Hellen Ssemakula,24,Unknown,Fort Portal,Medicine,2,71.0,72.0,72.0,71.7,B,74.7,20.1,Athletics,Yes,Day,hellen.ssemakula@student.edu,2023-04-25,0751955246
+S0388,Juliet Nakato,21,Female,Unknown,Economics,2,41.0,46.0,48.0,45.0,F,60.6,3.3,Volunteering,Yes,Boarding,juliet.nakato@student.edu,2023-05-31,0782250546
+S0389,Ronald Ochieng,21,Male,Kampala,Engineering,3,67.0,74.0,68.0,69.7,C,85.8,19.8,Athletics,Yes,Boarding,ronald.ochieng@student.edu,2022-12-18,0751626613
+S0390,Gloria Kyomuhendo,23,Female,Unknown,Business Administration,2,91.0,78.0,89.0,86.0,A,77.5,16.6,Music,No,Boarding,gloria.kyomuhendo@student.edu,2022-09-06,
+S0391,Juliet Auma,20,Female,Fort Portal,Agriculture,2,72.0,67.0,79.0,72.7,B,87.9,16.6,No Activity,Yes,Day,juliet.auma@student.edu,2023-10-31,0701375636
+S0392,Mary Okello,21,Female,Mbale,Education,2,53.0,83.0,73.0,69.7,C,79.8,12.6,Football,No,Boarding,mary.okello@student.edu,2024-08-19,0701630586
+S0393,Patrick Kabugo,19,Male,Masaka,Education,1,82.0,61.0,67.0,70.0,B,69.2,14.05,Athletics,Yes,Day,patrick.kabugo@student.edu,2024-06-14,0772434577
+S0394,Derrick Tendo,22,Male,Unknown,Economics,4,65.0,72.0,71.0,69.3,C,88.8,4.7,Volunteering,No,Day,derrick.tendo@student.edu,2024-09-04,0751138622
+S0395,Prossy Akello,18,Female,Mbale,Education,4,82.0,74.0,75.0,77.0,B,73.1,14.7,No Activity,Yes,Day,prossy.akello@student.edu,2024-07-12,0772290941
+S0396,Emmanuel Kyomuhendo,23,Male,Fort Portal,Education,3,62.0,63.0,72.0,65.7,C,97.0,8.8,Drama,Yes,Day,emmanuel.kyomuhendo@student.edu,2024-10-30,0782269061
+S0397,Agnes Nakamya,19,Female,Lira,Economics,3,67.0,75.0,54.0,65.3,C,96.9,7.0,Volunteering,No,Boarding,agnes.nakamya@student.edu,2024-09-14,0751812696
+S0398,Samuel Ssekandi,21,Male,Jinja,Economics,3,64.0,62.0,54.0,60.0,C,65.0,18.6,Debate Club,Yes,Boarding,samuel.ssekandi@student.edu,2023-09-10,0751495146
+S0399,Andrew Nabirye,22,Male,Fort Portal,Law,1,93.0,97.0,80.0,90.0,A,89.9,20.1,Athletics,No,Day,andrew.nabirye@student.edu,2022-12-05,0772930602
+S0400,Joan Auma,22,Female,Kampala,Computer Science,2,76.0,77.0,63.0,72.0,B,91.9,16.9,Music,Yes,Boarding,joan.auma@student.edu,2023-05-03,0751220668
+S0401,Emmanuel Ssekandi,19,Male,Kampala,Agriculture,4,90.0,79.0,83.0,84.0,A,70.0,14.05,Athletics,No,Day,emmanuel.ssekandi@student.edu,2024-12-02,0701150930
+S0402,Emmanuel Nabirye,24,Male,Jinja,Agriculture,2,90.0,74.0,70.0,78.0,B,74.6,15.7,Debate Club,Unknown,Boarding,emmanuel.nabirye@student.edu,2023-05-29,0751575045
+S0403,Faith Babirye,24,Female,Fort Portal,Medicine,3,75.0,86.0,55.0,72.0,B,67.0,9.7,Volunteering,No,Boarding,faith.babirye@student.edu,2023-10-09,0701646782
+S0404,David Nakato,22,Male,Kampala,Computer Science,4,75.0,72.0,75.0,74.0,B,100.0,2.9,Drama,No,Boarding,david.nakato@student.edu,2023-03-16,0701822184
+S0405,Stella Akello,21,Female,Masaka,Agriculture,2,88.0,100.0,100.0,96.0,A,81.4,21.1,Debate Club,No,Day,stella.akello@student.edu,2025-01-11,0700364274
+S0406,Sarah Namukasa,24,Female,Unknown,Agriculture,3,72.0,80.0,73.0,75.0,B,90.8,11.8,Debate Club,No,Boarding,sarah.namukasa@student.edu,2024-11-27,0701760368
+S0407,Fred Lubega,24,Male,Lira,Computer Science,2,85.0,81.0,75.0,80.3,A,81.4,17.5,Athletics,No,Boarding,fred.lubega@student.edu,2024-01-28,0782873768
+S0408,Irene Ssemakula,19,Female,Arua,Medicine,3,72.0,80.0,86.0,79.3,B,100.0,20.7,No Activity,Yes,Boarding,irene.ssemakula@student.edu,2024-09-15,0751377614
+S0409,Peter Mwesigwa,24,Male,Mbale,Engineering,3,67.0,58.0,64.0,63.0,C,99.9,15.5,No Activity,Yes,Boarding,peter.mwesigwa@student.edu,2025-01-01,0782486866
+S0410,Susan Lubega,21,Female,Arua,Engineering,3,79.0,79.0,68.0,75.3,B,99.2,12.3,Music,Yes,Boarding,susan.lubega@student.edu,2024-07-20,0701253297
+S0411,Sarah Nalubega,18,Female,Jinja,Agriculture,1,85.0,100.0,97.0,94.0,A,76.0,16.2,Volunteering,No,Day,sarah.nalubega@student.edu,2024-09-25,
+S0412,Henry Nalubega,21,Male,Arua,Agriculture,3,47.0,55.0,42.0,48.0,F,70.5,4.2,Football,No,Boarding,henry.nalubega@student.edu,2023-10-18,0700563765
+S0413,Henry Lubega,23,Male,Masaka,Business Administration,1,72.0,53.0,39.0,54.7,D,49.8,12.6,Drama,No,Boarding,henry.lubega@student.edu,2024-03-16,0772285342
+S0414,Ivan Nabirye,19,Male,Entebbe,Agriculture,3,68.0,68.0,67.0,67.7,C,89.9,7.9,Volunteering,Yes,Boarding,ivan.nabirye@student.edu,2022-11-12,
+S0415,Christine Ochieng,17,Female,Arua,Economics,4,76.0,79.0,69.0,74.7,B,85.3,17.4,Athletics,No,Boarding,christine.ochieng@student.edu,2025-01-13,0700410780
+S0416,Daniel Kato,18,Male,Fort Portal,Economics,1,72.0,66.0,63.0,67.0,C,79.9,14.5,Drama,No,Boarding,daniel.kato@student.edu,2024-03-07,0701365973
+S0417,Ruth Namukasa,19,Female,Mbarara,Agriculture,2,86.0,92.0,100.0,92.7,A,83.6,14.7,Music,Yes,Boarding,ruth.namukasa@student.edu,2022-12-31,0751770289
+S0418,Mary Nansubuga,23,Female,Arua,Medicine,1,51.0,55.0,73.0,59.7,D,85.5,17.0,Music,No,Boarding,mary.nansubuga@student.edu,2023-04-26,0701795938
+S0419,Kevin Okello,18,Male,Lira,Economics,4,51.0,54.0,66.0,57.0,D,93.4,6.0,Music,Yes,Day,kevin.okello@student.edu,2024-06-20,0751868646
+S0420,Hellen Opio,25,Unknown,Fort Portal,Computer Science,3,72.0,67.0,58.0,65.7,C,91.7,10.1,Debate Club,No,Day,hellen.opio@student.edu,2023-03-15,0700883411
+S0421,Brenda Wasswa,20,Female,Fort Portal,Agriculture,3,59.0,77.0,59.0,65.0,C,100.0,8.4,Chess,No,Day,brenda.wasswa@student.edu,2023-02-12,0700332403
+S0422,Fred Nansubuga,19,Male,Masaka,Computer Science,2,67.0,80.0,86.0,77.7,B,89.8,19.8,No Activity,No,Boarding,fred.nansubuga@student.edu,2022-12-03,0772405105
+S0423,Stella Kato,19,Female,Mbale,Computer Science,1,72.0,50.0,78.0,66.7,C,78.9,16.5,Drama,Yes,Boarding,stella.kato@student.edu,2024-03-31,0701756008
+S0424,Derrick Ssemakula,18,Male,Lira,Economics,1,77.0,65.0,72.0,71.3,B,74.8,13.8,Football,Yes,Boarding,derrick.ssemakula@student.edu,2024-07-31,0782537976
+S0425,Doreen Mwesigwa,17,Female,Mbarara,Engineering,4,88.0,84.0,76.0,82.7,A,74.3,20.0,Volunteering,Yes,Day,doreen.mwesigwa@student.edu,2023-07-04,0701481785
+S0426,Doreen Mutesi,24,Female,Fort Portal,Engineering,1,60.0,76.0,72.0,69.3,C,62.7,14.05,Volunteering,Yes,Boarding,doreen.mutesi@student.edu,2024-07-16,0700238436
+S0427,Isaac Musoke,17,Male,Kampala,Education,4,66.0,67.0,50.0,61.0,C,67.2,19.2,Debate Club,No,Day,isaac.musoke@student.edu,2022-12-08,0782338299
+S0428,Martin Babirye,24,Male,Jinja,Education,4,72.0,57.0,75.0,68.0,C,85.9,2.0,Music,Yes,Boarding,martin.babirye@student.edu,2024-10-14,0701784833
+S0429,Joan Okello,17,Female,Gulu,Law,2,64.0,58.0,44.0,55.3,D,87.0,9.6,Football,Yes,Day,joan.okello@student.edu,2024-10-14,0752803413
+S0430,Racheal Musoke,17,Female,Masaka,Medicine,3,84.0,94.0,78.0,85.3,A,100.0,12.8,Chess,No,Boarding,racheal.musoke@student.edu,2023-12-10,0700102742
+S0431,Edward Kiggundu,25,Male,Fort Portal,Business Administration,1,75.0,92.0,89.0,85.3,A,74.5,21.0,Football,Yes,Boarding,edward.kiggundu@student.edu,2024-12-07,0701472205
+S0432,Allan Auma,25,Male,Fort Portal,Engineering,4,30.0,43.0,72.0,48.3,F,93.0,8.3,Debate Club,Yes,Boarding,allan.auma@student.edu,2024-07-24,0751211529
+S0433,Mary Ssekandi,25,Female,Fort Portal,Business Administration,2,86.0,81.0,75.0,80.7,A,79.0,14.4,Football,No,Boarding,mary.ssekandi@student.edu,2024-02-07,0701474500
+S0434,Ronald Nabirye,24,Male,Lira,Computer Science,2,100.0,100.0,94.0,98.0,A,92.0,20.2,Football,No,Day,ronald.nabirye@student.edu,2023-01-26,0701335152
+S0435,Henry Nansubuga,21,Male,Lira,Economics,3,52.0,63.0,53.0,56.0,D,84.7,14.05,Athletics,Yes,Boarding,henry.nansubuga@student.edu,2024-11-30,0782711939
+S0436,Patrick Opio,25,Male,Gulu,Business Administration,4,60.0,57.0,63.0,60.0,C,80.5,5.4,Football,Unknown,Day,patrick.opio@student.edu,2023-02-11,0751717707
+S0437,Derrick Nansubuga,25,Male,Arua,Economics,1,67.0,73.0,83.0,74.3,B,73.9,7.8,Football,No,Boarding,derrick.nansubuga@student.edu,2022-11-20,0772314102
+S0438,Brian Opio,23,Male,Gulu,Engineering,4,77.0,84.0,73.0,78.0,B,81.4,15.1,Debate Club,No,Day,brian.opio@student.edu,2022-12-15,0751754237
+S0439,Fred Kato,17,Male,Fort Portal,Business Administration,2,72.0,62.0,72.0,68.7,C,86.1,14.4,No Activity,Yes,Day,fred.kato@student.edu,2024-09-01,0782266328
+S0440,Ivan Ochieng,25,Male,Kampala,Education,1,74.0,86.0,77.0,79.0,B,80.7,19.2,Football,Yes,Day,ivan.ochieng@student.edu,2024-02-26,0772114797
+S0441,Hellen Mutesi,24,Female,Masaka,Economics,2,62.0,64.0,83.0,69.7,C,83.4,10.7,No Activity,Yes,Boarding,hellen.mutesi@student.edu,2022-10-24,0772841838
+S0442,Grace Nakato,24,Female,Kampala,Engineering,3,70.0,52.0,56.0,59.3,D,88.3,9.0,Football,No,Day,grace.nakato@student.edu,2023-06-10,0772572753
+S0443,Mary Nalubega,25,Female,Lira,Education,4,71.0,97.0,82.0,83.3,A,85.5,20.9,Music,No,Boarding,mary.nalubega@student.edu,2023-08-19,0700166761
+S0444,Denis Babirye,22,Male,Lira,Agriculture,2,57.0,50.0,47.0,51.3,D,81.5,13.7,Football,Yes,Day,denis.babirye@student.edu,2023-11-02,0772797798
+S0445,Diana Akello,23,Unknown,Mbale,Medicine,1,80.0,79.0,66.0,75.0,B,90.2,18.1,Football,No,Day,diana.akello@student.edu,2023-01-08,0751521478
+S0446,David Tumusiime,24,Male,Masaka,Medicine,1,83.0,65.0,69.0,72.3,B,89.4,24.5,Debate Club,Yes,Day,david.tumusiime@student.edu,2023-04-12,0751112054
+S0447,Isaac Tumusiime,20,Male,Lira,Computer Science,2,80.0,74.0,75.0,76.3,B,83.5,12.9,Volunteering,Yes,Boarding,isaac.tumusiime@student.edu,2025-01-07,0700776276
+S0448,Natasha Wasswa,24,Female,Mbarara,Law,1,77.0,68.0,69.0,71.3,B,88.4,11.1,Football,Yes,Day,natasha.wasswa@student.edu,2024-08-19,0710013163
+S0449,Agnes Kato,22,Female,Mbale,Education,1,56.0,45.0,48.0,49.7,F,78.2,12.1,Music,Yes,Boarding,agnes.kato@student.edu,2024-11-12,0770901784
+S0450,David Kabugo,22,Male,Kampala,Computer Science,1,52.0,61.0,62.0,58.3,D,84.7,5.8,Volunteering,No,Day,david.kabugo@student.edu,2025-01-09,0701565310
+S0451,David Tendo,24,Unknown,Fort Portal,Business Administration,3,68.0,81.0,72.0,73.7,B,72.2,9.9,Volunteering,Yes,Day,david.tendo@student.edu,2024-07-08,0701642724
+S0452,Doreen Babirye,18,Female,Mbarara,Engineering,1,76.0,70.0,71.0,72.3,B,71.7,15.5,Drama,No,Boarding,doreen.babirye@student.edu,2022-08-29,0782360568
+S0453,Linda Babirye,21,Female,Mbale,Education,2,89.0,71.0,80.0,80.0,A,84.3,15.4,Debate Club,Yes,Boarding,linda.babirye@student.edu,2024-06-24,0772100418
+S0454,Diana Opio,21,Female,Kampala,Agriculture,1,74.0,74.0,72.0,73.3,B,81.4,13.0,Chess,Yes,Day,diana.opio@student.edu,2022-10-19,0700164517
+S0455,Joseph Opio,20,Male,Jinja,Business Administration,4,38.0,71.0,42.0,50.3,D,73.3,10.8,Athletics,Yes,Boarding,joseph.opio@student.edu,2023-10-04,0701126450
+S0456,Brian Lubega,20,Male,Mbarara,Agriculture,4,45.0,71.0,76.0,64.0,C,75.7,10.9,Debate Club,Yes,Boarding,brian.lubega@student.edu,2024-04-06,0782294676
+S0457,Joseph Akello,17,Unknown,Mbarara,Education,2,57.0,71.0,65.0,64.3,C,80.0,17.8,Debate Club,Yes,Boarding,joseph.akello@student.edu,2023-06-26,0772266950
+S0458,Martin Byaruhanga,19,Male,Entebbe,Law,1,99.0,98.0,99.0,98.7,A,86.2,18.2,Music,No,Boarding,martin.byaruhanga@student.edu,2024-12-21,0700916706
+S0459,Allan Tendo,22,Male,Fort Portal,Law,4,96.0,83.0,77.0,85.3,A,85.2,14.05,Chess,No,Day,allan.tendo@student.edu,2022-09-11,0700112950
+S0460,Derrick Babirye,20,Male,Lira,Medicine,2,62.0,91.0,61.0,71.3,B,80.1,15.8,Football,No,Day,derrick.babirye@student.edu,2023-05-20,0701677684
+S0461,Joel Kiggundu,25,Male,Lira,Education,4,58.0,47.0,69.0,58.0,D,74.5,13.6,Volunteering,Yes,Day,joel.kiggundu@student.edu,2023-09-29,0772249177
+S0462,Daniel Wasswa,20,Male,Jinja,Business Administration,2,59.0,71.0,74.0,68.0,C,73.3,25.8,Drama,No,Boarding,daniel.wasswa@student.edu,2024-09-19,0782309210
+S0463,Simon Nakato,24,Male,Lira,Medicine,4,72.0,64.0,66.0,67.3,C,69.8,15.9,Drama,Yes,Boarding,simon.nakato@student.edu,2023-07-21,0701737621
+S0464,Ronald Kabugo,25,Male,Mbale,Education,3,75.0,75.0,79.0,76.3,B,86.9,12.8,Drama,No,Day,ronald.kabugo@student.edu,2024-06-07,0701779054
+S0465,Derrick Ssekandi,25,Male,Kampala,Economics,1,73.0,65.0,46.0,61.3,C,83.2,9.2,Debate Club,No,Day,derrick.ssekandi@student.edu,2024-12-02,0782952891
+S0466,Collins Nalubega,20,Male,Mbale,Medicine,2,53.0,52.0,69.0,58.0,D,61.0,13.0,Volunteering,No,Day,collins.nalubega@student.edu,2024-07-10,0701283122
+S0467,Susan Nakamya,21,Female,Unknown,Law,3,95.0,71.0,83.0,83.0,A,81.4,23.4,Music,No,Boarding,susan.nakamya@student.edu,2022-09-29,0701424411
+S0468,Christine Mwesigwa,25,Female,Arua,Agriculture,3,69.0,93.0,64.0,75.3,B,68.7,10.0,Volunteering,Yes,Boarding,christine.mwesigwa@student.edu,2023-07-02,0700414851
+S0469,Martin Kiggundu,20,Unknown,Jinja,Computer Science,1,75.0,86.0,91.0,84.0,A,67.4,27.5,Athletics,Yes,Day,martin.kiggundu@student.edu,2022-12-10,
+S0470,Joseph Kiggundu,21,Male,Fort Portal,Agriculture,2,74.0,79.0,73.0,75.3,B,78.3,21.1,Debate Club,Yes,Day,joseph.kiggundu@student.edu,2023-01-13,0782850149
+S0471,Irene Nalubega,18,Female,Gulu,Medicine,2,71.0,55.0,67.0,64.3,C,87.6,17.0,Athletics,No,Day,irene.nalubega@student.edu,2023-08-06,0701106657
+S0472,Isaac Wasswa,18,Male,Gulu,Economics,2,63.0,58.0,63.0,61.3,C,56.0,11.9,Chess,No,Boarding,isaac.wasswa@student.edu,2022-10-26,0782985451
+S0473,Henry Byaruhanga,19,Male,Jinja,Education,4,71.0,74.0,72.0,72.3,B,68.8,19.8,Drama,Yes,Day,henry.byaruhanga@student.edu,2024-06-17,0782881385
+S0474,Brenda Mugisha,18,Female,Lira,Agriculture,4,62.0,73.0,68.0,67.7,C,73.3,15.4,Chess,No,Day,brenda.mugisha@student.edu,2022-08-15,0782184387
+S0475,Sarah Okello,21,Female,Lira,Engineering,2,77.0,71.0,75.0,74.3,B,72.7,22.8,Athletics,No,Day,sarah.okello@student.edu,2024-05-21,0782283911
+S0476,Moses Kato,21,Male,Kampala,Medicine,4,90.0,71.0,92.0,84.3,A,90.8,21.8,Athletics,Yes,Day,moses.kato@student.edu,2023-01-26,
+S0477,Mercy Nabirye,24,Female,Unknown,Agriculture,1,84.0,83.0,76.0,81.0,A,81.4,15.8,No Activity,Yes,Boarding,mercy.nabirye@student.edu,2023-07-31,
+S0478,Fred Auma,18,Male,Mbale,Law,1,67.0,60.0,65.0,64.0,C,88.6,3.2,Music,Yes,Boarding,fred.auma@student.edu,2023-05-21,0700229254
+S0479,Winnie Atim,24,Female,Arua,Economics,1,62.0,70.0,58.0,63.3,C,76.7,9.9,Football,Yes,Boarding,winnie.atim@student.edu,2023-06-10,0751886069
+S0480,Timothy Opio,23,Male,Kampala,Economics,3,56.0,75.0,74.0,68.3,C,91.2,23.1,Volunteering,Yes,Day,timothy.opio@student.edu,2023-12-08,0751846255
+S0481,Ronald Byaruhanga,23,Male,Arua,Economics,1,80.0,76.0,78.0,78.0,B,92.8,16.1,Chess,Yes,Boarding,ronald.byaruhanga@student.edu,2023-07-10,0700378908
+S0482,Gloria Tendo,17,Female,Mbarara,Medicine,3,59.0,67.0,68.0,64.7,C,82.0,9.7,Volunteering,No,Day,gloria.tendo@student.edu,2024-03-04,
+S0483,Ruth Nakamya,24,Female,Mbarara,Medicine,2,86.0,92.0,96.0,91.3,A,100.0,20.0,Football,No,Boarding,ruth.nakamya@student.edu,2024-07-29,0782819043
+S0484,Joan Nalubega,20,Unknown,Lira,Business Administration,4,84.0,72.0,71.0,75.7,B,86.0,18.1,Chess,No,Boarding,joan.nalubega@student.edu,2023-04-25,0701378183
+S0485,Henry Ochieng,23,Male,Jinja,Engineering,4,73.0,93.0,79.0,81.7,A,81.4,14.7,Drama,No,Boarding,henry.ochieng@student.edu,2024-01-21,0751773189
+S0486,Susan Nabirye,23,Female,Mbale,Economics,1,100.0,100.0,86.0,95.3,A,72.5,22.2,Volunteering,No,Boarding,susan.nabirye@student.edu,2023-12-15,
+S0487,Winnie Nansubuga,21,Female,Gulu,Law,4,88.0,82.0,87.0,85.7,A,81.4,2.0,Athletics,No,Day,winnie.nansubuga@student.edu,2023-05-18,0701115967
+S0488,Doreen Nalubega,20,Female,Gulu,Economics,4,72.0,67.0,60.0,66.3,C,100.0,16.4,Debate Club,No,Day,doreen.nalubega@student.edu,2024-03-15,0772373016
+S0489,Brian Ssemakula,18,Unknown,Fort Portal,Education,4,79.0,74.0,67.0,73.3,B,73.2,2.0,Drama,No,Boarding,brian.ssemakula@student.edu,2024-10-18,
+S0490,Christine Nalubega,18,Female,Jinja,Economics,3,84.0,71.0,70.0,75.0,B,85.7,9.6,No Activity,Yes,Boarding,christine.nalubega@student.edu,2024-11-29,0772266918
+S0491,Natasha Mutesi,21,Female,Arua,Medicine,2,72.0,79.0,83.0,78.0,B,85.4,17.4,Debate Club,Yes,Day,natasha.mutesi@student.edu,2024-10-11,0751301260
+S0492,Derrick Atim,21,Male,Gulu,Business Administration,4,61.0,63.0,72.0,65.3,C,70.3,8.0,Chess,Yes,Day,derrick.atim@student.edu,2024-11-20,
+S0493,Irene Auma,18,Female,Kampala,Agriculture,1,70.0,87.0,83.0,80.0,A,79.0,28.9,Drama,No,Boarding,irene.auma@student.edu,2024-11-14,0701350785
+S0494,Patience Akello,22,Female,Entebbe,Computer Science,2,72.0,66.0,76.0,71.3,B,98.5,10.8,Athletics,No,Day,patience.akello@student.edu,2023-02-12,0782993311
+S0495,Timothy Ssemakula,25,Male,Mbale,Computer Science,2,64.0,67.0,74.0,68.3,C,70.7,20.1,Chess,Yes,Boarding,timothy.ssemakula@student.edu,2023-12-30,0701592299
+S0496,Ruth Akello,23,Female,Masaka,Computer Science,1,72.0,57.0,66.0,65.0,C,81.0,9.0,Debate Club,No,Day,ruth.akello@student.edu,2024-04-08,0782980501
+S0497,Susan Kato,24,Female,Fort Portal,Computer Science,4,82.0,67.0,66.0,71.7,B,77.4,10.2,Debate Club,No,Boarding,susan.kato@student.edu,2022-12-14,0701831505
+S0498,Faith Nalubega,21,Female,Mbarara,Business Administration,1,41.0,50.0,41.0,44.0,F,68.2,2.3,Chess,No,Boarding,faith.nalubega@student.edu,2023-03-23,
+S0499,Faith Byaruhanga,21,Female,Mbale,Engineering,3,55.0,73.0,69.0,65.7,C,86.4,15.4,Chess,No,Day,faith.byaruhanga@student.edu,2024-11-04,0700558452
+S0500,Sarah Musoke,25,Female,Arua,Medicine,4,75.0,68.0,56.0,66.3,C,92.4,13.3,Football,No,Day,sarah.musoke@student.edu,2024-04-16,0772698045
